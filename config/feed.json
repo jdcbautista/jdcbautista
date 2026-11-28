@@ -10,32 +10,32 @@
       "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     {
-      "date": "2026-10-29",
+      "date": "2026-11-17",
       "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-      "link": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"
+      "source": "CNCF",
+      "text": "Is your OpenTelemetry pipeline becoming a performance bottleneck?",
+      "link": "https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/"
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-11-10",
       "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #540",
-      "link": "https://sreweekly.com/sre-weekly-issue-540/"
+      "source": "Rootly",
+      "text": "How to build on-call rotations that don't burn people out",
+      "link": "https://rootly.com/blog/how-to-build-on-call-rotations-that-dont-burn-people-out"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-11-27",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Data Contracts",
-      "link": "https://martinfowler.com/articles/data-contracts.html"
+      "source": "LWN",
+      "text": "Security updates for Friday",
+      "link": "https://lwn.net/Articles/1110189/"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "Grand Theft Auto VI proves why efficiency isn't a virtue",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+      "source": "The Verge",
+      "text": "People are pissed about Shrek 5's new look",
+      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
     }
   ]
 }
