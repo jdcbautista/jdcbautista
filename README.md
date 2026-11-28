@@ -39,10 +39,10 @@
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
 --><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/"><img src="generated/feed-item-0.svg?v=0142ef4d" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"><img src="generated/feed-item-1.svg?v=0a7f85da" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://sreweekly.com/sre-weekly-issue-540/"><img src="generated/feed-item-2.svg?v=03e55416" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/articles/data-contracts.html"><img src="generated/feed-item-3.svg?v=6283189e" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"><img src="generated/feed-item-4.svg?v=6c270b00" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/"><img src="generated/feed-item-1.svg?v=6ebebbda" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/how-to-build-on-call-rotations-that-dont-burn-people-out"><img src="generated/feed-item-2.svg?v=591d2eb2" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1110189/"><img src="generated/feed-item-3.svg?v=919d383f" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"><img src="generated/feed-item-4.svg?v=3b6bfe76" alt="News — The Verge" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
