@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-19",
+      "date": "2026-11-27",
       "track": "AI",
-      "source": "Google AI",
-      "text": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"
+      "source": "Simon Willison",
+      "text": "datasette-charts 0.4a0",
+      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-11-25",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
-      "link": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault"
+      "source": "CNCF",
+      "text": "🚀 The story behind \"Drone 2\": My KubeCon + CloudNativeCon North America 2026 keynote",
+      "link": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/"
+    },
+    {
+      "date": "2026-11-17",
+      "track": "SRE",
+      "source": "Grafana",
+      "text": "Find the log line that matters faster with full-text search in Grafana Cloud Logs",
+      "link": "https://grafana.com/blog/find-the-log-line-that-matters-faster-with-full-text-search-in-grafana-cloud-logs/"
     },
     {
       "date": "2026-11-24",
-      "track": "SRE",
-      "source": "Rootly",
-      "text": "If AI writes the retrospective, does anyone learn?",
-      "link": "https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"
-    },
-    {
-      "date": "2026-11-20",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: November 20",
-      "link": "https://martinfowler.com/fragments/2026-11-20.html"
+      "source": "Stack Overflow",
+      "text": "Prompt Injection Fixes Need Regression Tests",
+      "link": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-26",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
-      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
+      "source": "TechCrunch AI",
+      "text": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
     }
   ]
 }
