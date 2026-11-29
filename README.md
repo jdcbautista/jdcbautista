@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"><img src="generated/feed-item-0.svg?v=db8d4315" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault"><img src="generated/feed-item-1.svg?v=885a8d08" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"><img src="generated/feed-item-2.svg?v=e8936299" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/fragments/2026-11-20.html"><img src="generated/feed-item-3.svg?v=9699c707" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"><img src="generated/feed-item-4.svg?v=32832d45" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/"><img src="generated/feed-item-0.svg?v=0142ef4d" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/"><img src="generated/feed-item-1.svg?v=c2bda876" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/find-the-log-line-that-matters-faster-with-full-text-search-in-grafana-cloud-logs/"><img src="generated/feed-item-2.svg?v=12b4d0d1" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/"><img src="generated/feed-item-3.svg?v=0fdb7760" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"><img src="generated/feed-item-4.svg?v=5721aa41" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
