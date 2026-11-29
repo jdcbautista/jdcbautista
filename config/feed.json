@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-27",
+      "date": "2026-11-19",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+      "source": "Google AI",
+      "text": "Walter Isaacson on curiosity and creativity in the AI age.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-11-18",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "Is your OpenTelemetry pipeline becoming a performance bottleneck?",
-      "link": "https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/"
+      "source": "HashiCorp",
+      "text": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
+      "link": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault"
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-11-24",
       "track": "SRE",
       "source": "Rootly",
-      "text": "How to build on-call rotations that don't burn people out",
-      "link": "https://rootly.com/blog/how-to-build-on-call-rotations-that-dont-burn-people-out"
+      "text": "If AI writes the retrospective, does anyone learn?",
+      "link": "https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"
     },
     {
-      "date": "2026-11-27",
+      "date": "2026-11-20",
       "track": "Systems",
-      "source": "LWN",
-      "text": "Security updates for Friday",
-      "link": "https://lwn.net/Articles/1110189/"
+      "source": "Martin Fowler",
+      "text": "Fragments: November 20",
+      "link": "https://martinfowler.com/fragments/2026-11-20.html"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "track": "News",
-      "source": "The Verge",
-      "text": "People are pissed about Shrek 5's new look",
-      "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look"
+      "source": "Hacker News",
+      "text": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf"
     }
   ]
 }
