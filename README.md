@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=a364ddba" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=2f47b238" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/"><img src="generated/feed-item-0.svg?v=0142ef4d" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/"><img src="generated/feed-item-1.svg?v=c2bda876" alt="Cloud — CNCF" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/find-the-log-line-that-matters-faster-with-full-text-search-in-grafana-cloud-logs/"><img src="generated/feed-item-2.svg?v=12b4d0d1" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/"><img src="generated/feed-item-3.svg?v=0fdb7760" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"><img src="generated/feed-item-4.svg?v=5721aa41" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"><img src="generated/feed-item-0.svg?v=7bc9c9b0" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/get-more-from-your-kiro-investment-with-credit-pooling-a-guide-for-admins/"><img src="generated/feed-item-1.svg?v=51373b34" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/proactive-not-just-predictive-building-ai-reliability-guardrails"><img src="generated/feed-item-2.svg?v=cb0aed31" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1109990/"><img src="generated/feed-item-3.svg?v=c9bdb89b" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"><img src="generated/feed-item-4.svg?v=8219bb87" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>

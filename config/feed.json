@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-27",
-      "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
-    },
-    {
-      "date": "2026-11-25",
-      "track": "Cloud",
-      "source": "CNCF",
-      "text": "🚀 The story behind \"Drone 2\": My KubeCon + CloudNativeCon North America 2026 keynote",
-      "link": "https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/"
-    },
-    {
-      "date": "2026-11-17",
-      "track": "SRE",
-      "source": "Grafana",
-      "text": "Find the log line that matters faster with full-text search in Grafana Cloud Logs",
-      "link": "https://grafana.com/blog/find-the-log-line-that-matters-faster-with-full-text-search-in-grafana-cloud-logs/"
-    },
-    {
       "date": "2026-11-24",
-      "track": "Systems",
-      "source": "Stack Overflow",
-      "text": "Prompt Injection Fixes Need Regression Tests",
-      "link": "https://stackoverflow.blog/2026/11/24/prompt-injection-fixes-need-regression-tests/"
+      "track": "AI",
+      "source": "Google AI",
+      "text": "How Gemini is changing the game for Golden State's organization and fans.",
+      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "Cloud",
+      "source": "AWS DevOps",
+      "text": "Get more from your Kiro investment with credit pooling: A guide for admins",
+      "link": "https://aws.amazon.com/blogs/devops/get-more-from-your-kiro-investment-with-credit-pooling-a-guide-for-admins/"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "SRE",
+      "source": "Gremlin",
+      "text": "Proactive, not just predictive: Building AI reliability guardrails",
+      "link": "https://www.gremlin.com/blog/proactive-not-just-predictive-building-ai-reliability-guardrails"
     },
     {
       "date": "2026-11-26",
+      "track": "Systems",
+      "source": "LWN",
+      "text": "Security updates for Thursday",
+      "link": "https://lwn.net/Articles/1109990/"
+    },
+    {
+      "date": "2026-11-29",
       "track": "News",
       "source": "TechCrunch AI",
-      "text": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+      "text": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
     }
   ]
 }
