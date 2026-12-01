@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-30",
+      "date": "2026-11-02",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026"
+      "source": "Import AI",
+      "text": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+      "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/"
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-11-16",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
-      "link": "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more"
-    },
-    {
-      "date": "2026-11-30",
-      "track": "SRE",
-      "source": "Datadog",
-      "text": "Find and fix production issues autonomously with Bits AI",
-      "link": "https://www.datadoghq.com/blog/bits-ai-autonomous-ops/"
-    },
-    {
-      "date": "2026-11-09",
-      "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
-      "link": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4"
+      "source": "Kubernetes",
+      "text": "Scheduling the removal of the kube-proxy IPVS backend",
+      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
     },
     {
       "date": "2026-12-01",
+      "track": "SRE",
+      "source": "Datadog",
+      "text": "Open sourcing PG Proxy: How we proxy 4 trillion queries a month",
+      "link": "https://www.datadoghq.com/blog/open-source-pg-proxy/"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "Systems",
+      "source": "Martin Fowler",
+      "text": "Fragments: November 20",
+      "link": "https://martinfowler.com/fragments/2026-11-20.html"
+    },
+    {
+      "date": "2026-11-30",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
-      "link": "https://adventofpuzzles.io/"
+      "source": "Ars Technica",
+      "text": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
     }
   ]
 }
