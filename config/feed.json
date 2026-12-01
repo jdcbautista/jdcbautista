@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-24",
+      "date": "2026-11-30",
       "track": "AI",
-      "source": "Google AI",
-      "text": "How Gemini is changing the game for Golden State's organization and fans.",
-      "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+      "source": "OpenAI",
+      "text": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-11-23",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "Get more from your Kiro investment with credit pooling: A guide for admins",
-      "link": "https://aws.amazon.com/blogs/devops/get-more-from-your-kiro-investment-with-credit-pooling-a-guide-for-admins/"
+      "source": "HashiCorp",
+      "text": "Terraform introduces tfpolicy support for Stacks, SCIM support, and more",
+      "link": "https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-11-30",
       "track": "SRE",
-      "source": "Gremlin",
-      "text": "Proactive, not just predictive: Building AI reliability guardrails",
-      "link": "https://www.gremlin.com/blog/proactive-not-just-predictive-building-ai-reliability-guardrails"
+      "source": "Datadog",
+      "text": "Find and fix production issues autonomously with Bits AI",
+      "link": "https://www.datadoghq.com/blog/bits-ai-autonomous-ops/"
     },
     {
-      "date": "2026-11-26",
+      "date": "2026-11-09",
       "track": "Systems",
-      "source": "LWN",
-      "text": "Security updates for Thursday",
-      "link": "https://lwn.net/Articles/1109990/"
+      "source": "Netflix Tech",
+      "text": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
+      "link": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+      "source": "Hacker News",
+      "text": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+      "link": "https://adventofpuzzles.io/"
     }
   ]
 }

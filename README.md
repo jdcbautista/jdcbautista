@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=2f47b238" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=9fe1b0fe" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"><img src="generated/feed-item-0.svg?v=7bc9c9b0" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/get-more-from-your-kiro-investment-with-credit-pooling-a-guide-for-admins/"><img src="generated/feed-item-1.svg?v=51373b34" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/proactive-not-just-predictive-building-ai-reliability-guardrails"><img src="generated/feed-item-2.svg?v=cb0aed31" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1109990/"><img src="generated/feed-item-3.svg?v=c9bdb89b" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"><img src="generated/feed-item-4.svg?v=8219bb87" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://openai.com/business/customer-stories/netomi-2026"><img src="generated/feed-item-0.svg?v=11b5f367" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/terraform-introduces-tfpolicy-support-for-stacks-scim-support-and-more"><img src="generated/feed-item-1.svg?v=2dcf3f70" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/bits-ai-autonomous-ops/"><img src="generated/feed-item-2.svg?v=122f719f" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=95d7bb02" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://adventofpuzzles.io/"><img src="generated/feed-item-4.svg?v=5c576772" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
