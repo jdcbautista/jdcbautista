@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"><img src="generated/feed-item-0.svg?v=9fc11095" alt="AI — Hugging Face" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity"><img src="generated/feed-item-1.svg?v=de76207e" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/observabilitycon-on-the-road-new-sessions-coming-to-you-in-2027/"><img src="generated/feed-item-2.svg?v=b292a690" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=6e05a962" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"><img src="generated/feed-item-4.svg?v=81027810" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/1/datasette-2/"><img src="generated/feed-item-0.svg?v=7fb2afa0" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"><img src="generated/feed-item-1.svg?v=4f57a8b6" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/engineering/ebpf-profiling-application-context/"><img src="generated/feed-item-2.svg?v=c7f90e91" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=76b80c60" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://lsrx.net/blog/the-uberization-of-software"><img src="generated/feed-item-4.svg?v=87889963" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
