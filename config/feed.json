@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-02",
-      "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-      "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/"
-    },
-    {
-      "date": "2026-11-16",
-      "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "Scheduling the removal of the kube-proxy IPVS backend",
-      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
-    },
-    {
       "date": "2026-12-01",
-      "track": "SRE",
-      "source": "Datadog",
-      "text": "Open sourcing PG Proxy: How we proxy 4 trillion queries a month",
-      "link": "https://www.datadoghq.com/blog/open-source-pg-proxy/"
+      "track": "AI",
+      "source": "Hugging Face",
+      "text": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra"
     },
     {
       "date": "2026-11-20",
-      "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: November 20",
-      "link": "https://martinfowler.com/fragments/2026-11-20.html"
+      "track": "Cloud",
+      "source": "HashiCorp",
+      "text": "Nomad in 2026: A Year of Scale, Security, and Ecosystem Velocity",
+      "link": "https://www.hashicorp.com/blog/nomad-in-2026-a-year-of-scale-security-and-ecosystem-velocity"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-11-18",
+      "track": "SRE",
+      "source": "Grafana",
+      "text": "ObservabilityCON on the Road: New sessions coming to you in 2027",
+      "link": "https://grafana.com/blog/observabilitycon-on-the-road-new-sessions-coming-to-you-in-2027/"
+    },
+    {
+      "date": "2026-12-02",
+      "track": "Systems",
+      "source": "InfoQ",
+      "text": "Lessons Learned from Migrating Unit Tests from XCTest to Swift Testing",
+      "link": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    },
+    {
+      "date": "2026-12-01",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
-      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/"
+      "source": "MIT Tech Review",
+      "text": "Raising the stakes for enterprise networks with AI modernization",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
     }
   ]
 }
