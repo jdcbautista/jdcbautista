@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-01",
+      "date": "2026-11-16",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette 1.0a46",
-      "link": "https://simonwillison.net/2026/Dec/1/datasette-2/"
+      "source": "Import AI",
+      "text": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-03",
       "track": "Cloud",
       "source": "CNCF",
-      "text": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
-      "link": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
+      "text": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+      "link": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-11-20",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Bringing application context to full-host eBPF profiling",
-      "link": "https://www.datadoghq.com/blog/engineering/ebpf-profiling-application-context/"
+      "source": "Grafana",
+      "text": "From AI agents to fishing dashboards: The latest stories from Unprompted, the Grafana Labs engineering blog",
+      "link": "https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-03",
       "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"
+      "source": "LWN",
+      "text": "[$] Publii: a headless CMS for static web sites",
+      "link": "https://lwn.net/Articles/1109473/"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "track": "News",
-      "source": "Hacker News",
-      "text": "The Uberization of Software",
-      "link": "https://lsrx.net/blog/the-uberization-of-software"
+      "source": "The Verge",
+      "text": "Bitcoin prices plunge after warnings of AI cryptography risks",
+      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
     }
   ]
 }
