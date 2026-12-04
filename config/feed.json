@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-16",
+      "date": "2026-12-02",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/"
+      "source": "Simon Willison",
+      "text": "datasette 1.0a47",
+      "link": "https://simonwillison.net/2026/Dec/2/datasette/"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-02",
       "track": "Cloud",
       "source": "CNCF",
-      "text": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-      "link": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/"
+      "text": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+      "link": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-01",
       "track": "SRE",
-      "source": "Grafana",
-      "text": "From AI agents to fishing dashboards: The latest stories from Unprompted, the Grafana Labs engineering blog",
-      "link": "https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/"
+      "source": "Datadog",
+      "text": "Open sourcing PG Proxy: How we proxy 4 trillion queries a month",
+      "link": "https://www.datadoghq.com/blog/open-source-pg-proxy/"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-10-26",
       "track": "Systems",
-      "source": "LWN",
-      "text": "[$] Publii: a headless CMS for static web sites",
-      "link": "https://lwn.net/Articles/1109473/"
+      "source": "Netflix Tech",
+      "text": "Making Failure Diagnosis Reliable with Pensive AI",
+      "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
     },
     {
       "date": "2026-12-03",
       "track": "News",
-      "source": "The Verge",
-      "text": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security"
+      "source": "Hacker News",
+      "text": "Jensen Huang's defiant approach during appearance before Senate committee",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
     }
   ]
 }
