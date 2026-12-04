@@ -5,37 +5,37 @@
     {
       "date": "2026-12-02",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette 1.0a47",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/"
+      "source": "Hugging Face",
+      "text": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-11-30",
       "track": "Cloud",
       "source": "CNCF",
-      "text": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
-      "link": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/"
+      "text": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
+      "link": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "track": "SRE",
       "source": "Datadog",
-      "text": "Open sourcing PG Proxy: How we proxy 4 trillion queries a month",
-      "link": "https://www.datadoghq.com/blog/open-source-pg-proxy/"
+      "text": "Datadog at NeurIPS 2026",
+      "link": "https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/"
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-12-04",
       "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Making Failure Diagnosis Reliable with Pensive AI",
-      "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
+      "source": "InfoQ",
+      "text": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+      "link": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Jensen Huang's defiant approach during appearance before Senate committee",
-      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031"
+      "source": "Ars Technica",
+      "text": "Chrome will stop trusting popular HTTPS certificates in March",
+      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
     }
   ]
 }
