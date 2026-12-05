@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-02",
+      "date": "2026-12-05",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-      "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/"
+      "source": "Simon Willison",
+      "text": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-10-27",
       "track": "Cloud",
       "source": "Kubernetes",
-      "text": "Scheduling the removal of the kube-proxy IPVS backend",
-      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
+      "text": "Announcing the Workload Conformance Working Group",
+      "link": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"
     },
     {
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Add vertical rightsizing to HPA-scaled Kubernetes workloads",
-      "link": "https://www.datadoghq.com/blog/vertical-rightsizing/"
+      "source": "Rootly",
+      "text": "Agentic problems, agentic cures: a 2026 recap",
+      "link": "https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-04",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Data Contracts",
-      "link": "https://martinfowler.com/articles/data-contracts.html"
+      "source": "LWN",
+      "text": "Security updates for Friday",
+      "link": "https://lwn.net/Articles/1111598/"
     },
     {
       "date": "2026-12-05",
       "track": "News",
       "source": "Hacker News",
-      "text": "FreeHand",
-      "link": "https://microsoft.github.io/FreeHand/"
+      "text": "Yes, P-256 is probably cooked",
+      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/"
     }
   ]
 }

@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/"><img src="generated/feed-item-0.svg?v=273ba4f8" alt="AI — Import AI" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/"><img src="generated/feed-item-1.svg?v=b1a68e5d" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/vertical-rightsizing/"><img src="generated/feed-item-2.svg?v=ecd4a9d3" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/articles/data-contracts.html"><img src="generated/feed-item-3.svg?v=6283189e" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://microsoft.github.io/FreeHand/"><img src="generated/feed-item-4.svg?v=3d8e3ef3" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"><img src="generated/feed-item-0.svg?v=45f39ef5" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"><img src="generated/feed-item-1.svg?v=48787ceb" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"><img src="generated/feed-item-2.svg?v=8efbc4c3" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1111598/"><img src="generated/feed-item-3.svg?v=06b2d860" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.int08h.com/post/how-cooked-are-your-keys/"><img src="generated/feed-item-4.svg?v=083c2ac3" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
