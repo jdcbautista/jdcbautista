@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-02",
+      "date": "2026-11-02",
       "track": "AI",
-      "source": "Hugging Face",
-      "text": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+      "source": "Import AI",
+      "text": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+      "link": "https://jack-clark.net/2026/11/02/import-ai-479-spacewar-low-latency-tasks-versus-llms-genie-4/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-11-16",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
-      "link": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/"
+      "source": "Kubernetes",
+      "text": "Scheduling the removal of the kube-proxy IPVS backend",
+      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-01",
       "track": "SRE",
       "source": "Datadog",
-      "text": "Datadog at NeurIPS 2026",
-      "link": "https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/"
+      "text": "Add vertical rightsizing to HPA-scaled Kubernetes workloads",
+      "link": "https://www.datadoghq.com/blog/vertical-rightsizing/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-11-18",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
-      "link": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "Martin Fowler",
+      "text": "Data Contracts",
+      "link": "https://martinfowler.com/articles/data-contracts.html"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Chrome will stop trusting popular HTTPS certificates in March",
-      "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+      "source": "Hacker News",
+      "text": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/"
     }
   ]
 }
