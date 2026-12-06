@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=7050c51f" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=e0fa4229" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"><img src="generated/feed-item-0.svg?v=45f39ef5" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/"><img src="generated/feed-item-0.svg?v=f8fee2be" alt="AI — Import AI" width="720" align="top" /></a><!--
 --><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"><img src="generated/feed-item-1.svg?v=48787ceb" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"><img src="generated/feed-item-2.svg?v=8efbc4c3" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1111598/"><img src="generated/feed-item-3.svg?v=06b2d860" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.int08h.com/post/how-cooked-are-your-keys/"><img src="generated/feed-item-4.svg?v=083c2ac3" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://sreweekly.com/sre-weekly-issue-543/"><img src="generated/feed-item-2.svg?v=c4aac0f5" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1111447/"><img src="generated/feed-item-3.svg?v=508eecde" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"><img src="generated/feed-item-4.svg?v=07169c23" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
