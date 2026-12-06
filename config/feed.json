@@ -3,11 +3,11 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-05",
+      "date": "2026-11-09",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "Quoting Joint statement from OpenAI and Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+      "source": "Import AI",
+      "text": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/"
     },
     {
       "date": "2026-10-27",
@@ -17,25 +17,25 @@
       "link": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-11-16",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "Agentic problems, agentic cures: a 2026 recap",
-      "link": "https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"
+      "source": "SRE Weekly",
+      "text": "SRE Weekly Issue #543",
+      "link": "https://sreweekly.com/sre-weekly-issue-543/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-12-03",
       "track": "Systems",
       "source": "LWN",
-      "text": "Security updates for Friday",
-      "link": "https://lwn.net/Articles/1111598/"
+      "text": "NixOS 26.11 released",
+      "link": "https://lwn.net/Articles/1111447/"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-04",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Yes, P-256 is probably cooked",
-      "link": "https://www.int08h.com/post/how-cooked-are-your-keys/"
+      "source": "Ars Technica",
+      "text": "\"Unbelievable\": Jensen Huang's biggest stumbles at the Senate hearing",
+      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
     }
   ]
 }
