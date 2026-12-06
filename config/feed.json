@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-09",
+      "date": "2026-12-04",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/"
+      "source": "Simon Willison",
+      "text": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "link": "https://simonwillison.net/2026/Dec/4/talk-python/"
     },
     {
-      "date": "2026-10-27",
+      "date": "2026-11-17",
       "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "Announcing the Workload Conformance Working Group",
-      "link": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"
-    },
-    {
-      "date": "2026-11-16",
-      "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #543",
-      "link": "https://sreweekly.com/sre-weekly-issue-543/"
+      "source": "HashiCorp",
+      "text": "From exposed secrets to managed credentials: Reducing credential risk across the application lifecycle",
+      "link": "https://www.hashicorp.com/blog/from-exposed-secrets-to-managed-credentials"
     },
     {
       "date": "2026-12-03",
-      "track": "Systems",
-      "source": "LWN",
-      "text": "NixOS 26.11 released",
-      "link": "https://lwn.net/Articles/1111447/"
+      "track": "SRE",
+      "source": "Grafana",
+      "text": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
+      "link": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-10-26",
+      "track": "Systems",
+      "source": "Netflix Tech",
+      "text": "Making Failure Diagnosis Reliable with Pensive AI",
+      "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
+    },
+    {
+      "date": "2026-12-06",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "\"Unbelievable\": Jensen Huang's biggest stumbles at the Senate hearing",
-      "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+      "source": "TechCrunch AI",
+      "text": "SNL lampoons the 'bipartisan whoopass' of Jensen Huang's Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
     }
   ]
 }
