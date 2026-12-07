@@ -5,37 +5,37 @@
     {
       "date": "2026-12-04",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "link": "https://simonwillison.net/2026/Dec/4/talk-python/"
+      "source": "OpenAI",
+      "text": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-10-27",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "From exposed secrets to managed credentials: Reducing credential risk across the application lifecycle",
-      "link": "https://www.hashicorp.com/blog/from-exposed-secrets-to-managed-credentials"
+      "source": "Kubernetes",
+      "text": "Announcing the Workload Conformance Working Group",
+      "link": "https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"
+    },
+    {
+      "date": "2026-11-18",
+      "track": "SRE",
+      "source": "Gremlin",
+      "text": "Proactive, not just predictive: Building AI reliability guardrails",
+      "link": "https://www.gremlin.com/blog/proactive-not-just-predictive-building-ai-reliability-guardrails"
+    },
+    {
+      "date": "2026-12-07",
+      "track": "Systems",
+      "source": "InfoQ",
+      "text": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "link": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
       "date": "2026-12-03",
-      "track": "SRE",
-      "source": "Grafana",
-      "text": "Save the date: GrafanaCON 2027 is coming to New York City in April!",
-      "link": "https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/"
-    },
-    {
-      "date": "2026-10-26",
-      "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Making Failure Diagnosis Reliable with Pensive AI",
-      "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
-    },
-    {
-      "date": "2026-12-06",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "SNL lampoons the 'bipartisan whoopass' of Jensen Huang's Senate hearing",
-      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+      "source": "MIT Tech Review",
+      "text": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
     }
   ]
 }
