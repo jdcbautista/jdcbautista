@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=e0fa4229" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=99d87fa4" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/4/talk-python/"><img src="generated/feed-item-0.svg?v=a7949119" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/from-exposed-secrets-to-managed-credentials"><img src="generated/feed-item-1.svg?v=2de206f6" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/save-the-date-grafanacon-2027-is-coming-to-new-york-city-in-april-/"><img src="generated/feed-item-2.svg?v=081b5bfe" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=e8c39671" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"><img src="generated/feed-item-4.svg?v=5ee53a88" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex"><img src="generated/feed-item-0.svg?v=b65e5dbd" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/"><img src="generated/feed-item-1.svg?v=48787ceb" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/proactive-not-just-predictive-building-ai-reliability-guardrails"><img src="generated/feed-item-2.svg?v=cb0aed31" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=5d101a56" alt="Systems — InfoQ" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"><img src="generated/feed-item-4.svg?v=aea66b42" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
