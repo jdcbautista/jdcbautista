@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/7/transcribe-2/"><img src="generated/feed-item-0.svg?v=4e3b39b1" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/"><img src="generated/feed-item-1.svg?v=6fd55114" alt="Cloud — CNCF" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/"><img src="generated/feed-item-2.svg?v=afdaef9a" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/"><img src="generated/feed-item-3.svg?v=fb6190a5" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"><img src="generated/feed-item-4.svg?v=ad609e43" alt="News — Ars Technica" width="720" align="top" /></a><!--
+--><a href="https://huggingface.co/blog/qwen4"><img src="generated/feed-item-0.svg?v=ce247e9e" alt="AI — Hugging Face" width="720" align="top" /></a><!--
+--><a href="https://blog.cloudflare.com/pq-is-still-safe/"><img src="generated/feed-item-1.svg?v=dddb1939" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/"><img src="generated/feed-item-2.svg?v=30b0ca07" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"><img src="generated/feed-item-3.svg?v=15573643" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"><img src="generated/feed-item-4.svg?v=973cba80" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
