@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-04",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      "source": "Hugging Face",
+      "text": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4"
     },
     {
       "date": "2026-12-01",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "Building secure AI agent infrastructure with OpenShell",
-      "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/"
+      "source": "Cloudflare",
+      "text": "Post-quantum cryptography is still safe",
+      "link": "https://blog.cloudflare.com/pq-is-still-safe/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-04",
       "track": "SRE",
-      "source": "Grafana",
-      "text": "From AI agents to fishing dashboards: The latest stories from Unprompted, the Grafana Labs engineering blog",
-      "link": "https://grafana.com/blog/from-ai-agents-to-fishing-dashboards-the-latest-stories-from-unprompted/"
+      "source": "Datadog",
+      "text": "Datadog at NeurIPS 2026",
+      "link": "https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/"
     },
     {
       "date": "2026-12-07",
       "track": "Systems",
       "source": "Stack Overflow",
-      "text": "Why git blame is not enough to trace a production bug",
-      "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/"
+      "text": "AI won't replace project managers, but it is reshaping how work gets done",
+      "link": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "California orders wireless carriers to publish accurate signal strength maps",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/"
+      "source": "Hacker News",
+      "text": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
     }
   ]
 }
