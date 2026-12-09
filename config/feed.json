@@ -5,37 +5,37 @@
     {
       "date": "2026-12-08",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "Quoting Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/8/anthropic/"
-    },
-    {
-      "date": "2026-12-07",
-      "track": "Cloud",
-      "source": "CNCF",
-      "text": "Choosing a vendor-neutral AI coding harness",
-      "link": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"
+      "source": "Google AI",
+      "text": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     },
     {
       "date": "2026-12-03",
-      "track": "SRE",
-      "source": "Gremlin",
-      "text": "How to make your Google Cloud backend services zone-redundant",
-      "link": "https://www.gremlin.com/blog/how-to-make-google-cloud-backend-services-zone-redundant"
+      "track": "Cloud",
+      "source": "CNCF",
+      "text": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+      "link": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-11-18",
+      "track": "SRE",
+      "source": "Gremlin",
+      "text": "Scaling Azure Application Gateway for traffic spikes",
+      "link": "https://www.gremlin.com/blog/scaling-azure-application-gateway-for-traffic-spikes"
+    },
+    {
+      "date": "2026-12-08",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Bliki: Generated Glossary",
-      "link": "https://martinfowler.com/bliki/GeneratedGlossary.html"
+      "source": "Stack Overflow",
+      "text": "The real economics of AI inference",
+      "link": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/"
     },
     {
       "date": "2026-12-08",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "Energy Systems for the Future",
-      "link": "https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"
+      "source": "Ars Technica",
+      "text": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
+      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
     }
   ]
 }
