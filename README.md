@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=4f909167" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=04fafec5" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://huggingface.co/blog/qwen4"><img src="generated/feed-item-0.svg?v=ce247e9e" alt="AI — Hugging Face" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/pq-is-still-safe/"><img src="generated/feed-item-1.svg?v=dddb1939" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/ai/datadog-at-neurips-2026/"><img src="generated/feed-item-2.svg?v=30b0ca07" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/"><img src="generated/feed-item-3.svg?v=15573643" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"><img src="generated/feed-item-4.svg?v=973cba80" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/8/anthropic/"><img src="generated/feed-item-0.svg?v=cb1fc637" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"><img src="generated/feed-item-1.svg?v=4292b70f" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/how-to-make-google-cloud-backend-services-zone-redundant"><img src="generated/feed-item-2.svg?v=002344d7" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/bliki/GeneratedGlossary.html"><img src="generated/feed-item-3.svg?v=bc3988a3" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/"><img src="generated/feed-item-4.svg?v=45e3fb70" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
