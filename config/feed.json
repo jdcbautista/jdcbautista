@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-07",
       "track": "AI",
-      "source": "Google AI",
-      "text": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      "source": "Import AI",
+      "text": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "track": "Cloud",
       "source": "CNCF",
-      "text": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-      "link": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/"
+      "text": "CRI-O ended support for container-level restore",
+      "link": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-08",
       "track": "SRE",
-      "source": "Gremlin",
-      "text": "Scaling Azure Application Gateway for traffic spikes",
-      "link": "https://www.gremlin.com/blog/scaling-azure-application-gateway-for-traffic-spikes"
+      "source": "Datadog",
+      "text": "Looking back at a year of running on Datadog On-Call",
+      "link": "https://www.datadoghq.com/blog/looking-back-at-a-year-of-running-on-datadog-on-call/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-10-26",
       "track": "Systems",
-      "source": "Stack Overflow",
-      "text": "The real economics of AI inference",
-      "link": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/"
+      "source": "Netflix Tech",
+      "text": "Making Failure Diagnosis Reliable with Pensive AI",
+      "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "track": "News",
       "source": "Ars Technica",
-      "text": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-      "link": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/"
+      "text": "Microsoft finally addresses years of complaints about Windows Search",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
     }
   ]
 }
