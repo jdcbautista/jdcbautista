@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-07",
+      "date": "2026-12-09",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+      "source": "OpenAI",
+      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-11-20",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "CRI-O ended support for container-level restore",
-      "link": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/"
+      "source": "AWS DevOps",
+      "text": "Track AWS CloudFormation StackSets deployments with progress visibility",
+      "link": "https://aws.amazon.com/blogs/devops/track-aws-cloudformation-stacksets-deployments-with-progress-visibility/"
     },
     {
       "date": "2026-12-08",
       "track": "SRE",
       "source": "Datadog",
-      "text": "Looking back at a year of running on Datadog On-Call",
-      "link": "https://www.datadoghq.com/blog/looking-back-at-a-year-of-running-on-datadog-on-call/"
+      "text": "Evaluate voice and image agent quality with Datadog",
+      "link": "https://www.datadoghq.com/blog/audio-image-evaluators/"
     },
     {
-      "date": "2026-10-26",
+      "date": "2026-12-10",
       "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Making Failure Diagnosis Reliable with Pensive AI",
-      "link": "https://netflixtechblog.com/making-failure-diagnosis-reliable-with-pensive-ai-6b0811a1c015?source=rss----2615bd06b42e---4"
+      "source": "InfoQ",
+      "text": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+      "link": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Microsoft finally addresses years of complaints about Windows Search",
-      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/"
+      "source": "The Verge",
+      "text": "Xiaomi 18 boasts the best of the 18 Pro's camera",
+      "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price"
     }
   ]
 }
