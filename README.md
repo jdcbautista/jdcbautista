@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/investing-in-san-francisco-housing"><img src="generated/feed-item-0.svg?v=23965962" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/"><img src="generated/feed-item-1.svg?v=a6044fe0" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/"><img src="generated/feed-item-2.svg?v=acfaa648" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/bliki/GeneratedGlossary.html"><img src="generated/feed-item-3.svg?v=bc3988a3" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"><img src="generated/feed-item-4.svg?v=75771169" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://huggingface.co/blog/training-swarms-part-2"><img src="generated/feed-item-0.svg?v=a6fc5513" alt="AI — Hugging Face" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/"><img src="generated/feed-item-1.svg?v=f446d49f" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"><img src="generated/feed-item-2.svg?v=8efbc4c3" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1111617/"><img src="generated/feed-item-3.svg?v=3d2a5169" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"><img src="generated/feed-item-4.svg?v=8107d2b3" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
