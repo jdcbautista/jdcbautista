@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=c6205161" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=35bf3be0" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/violence-interventions-in-chatgpt"><img src="generated/feed-item-0.svg?v=46bf6a25" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/track-aws-cloudformation-stacksets-deployments-with-progress-visibility/"><img src="generated/feed-item-1.svg?v=29dd2a78" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/audio-image-evaluators/"><img src="generated/feed-item-2.svg?v=16306a43" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=8c89b6a9" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price"><img src="generated/feed-item-4.svg?v=3359d7c2" alt="News — The Verge" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/investing-in-san-francisco-housing"><img src="generated/feed-item-0.svg?v=23965962" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://blog.cloudflare.com/consent-aware-rum-zaraz/"><img src="generated/feed-item-1.svg?v=a6044fe0" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/"><img src="generated/feed-item-2.svg?v=acfaa648" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/bliki/GeneratedGlossary.html"><img src="generated/feed-item-3.svg?v=bc3988a3" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"><img src="generated/feed-item-4.svg?v=75771169" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
