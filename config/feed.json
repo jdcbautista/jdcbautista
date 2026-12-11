@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing"
+      "source": "Hugging Face",
+      "text": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "link": "https://huggingface.co/blog/training-swarms-part-2"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-11-19",
       "track": "Cloud",
-      "source": "Cloudflare",
-      "text": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/"
+      "source": "AWS DevOps",
+      "text": "What's new in AWS Transform – continuous modernization for re:Invent 2026",
+      "link": "https://aws.amazon.com/blogs/devops/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-04",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Ship features faster with full product telemetry using Agentic Tracking Plans",
-      "link": "https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/"
+      "source": "Rootly",
+      "text": "Agentic problems, agentic cures: a 2026 recap",
+      "link": "https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"
     },
     {
-      "date": "2026-11-12",
+      "date": "2026-12-10",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Bliki: Generated Glossary",
-      "link": "https://martinfowler.com/bliki/GeneratedGlossary.html"
+      "source": "LWN",
+      "text": "[$] Progress in the slow removal of high memory",
+      "link": "https://lwn.net/Articles/1111617/"
     },
     {
       "date": "2026-12-10",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
-      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      "source": "MIT Tech Review",
+      "text": "The Download: An AI doomsday forecast and the end of gas stations",
+      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
     }
   ]
 }
