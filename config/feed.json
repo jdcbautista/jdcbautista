@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "track": "AI",
       "source": "OpenAI",
-      "text": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "text": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-09",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "Track AWS CloudFormation StackSets deployments with progress visibility",
-      "link": "https://aws.amazon.com/blogs/devops/track-aws-cloudformation-stacksets-deployments-with-progress-visibility/"
+      "source": "Cloudflare",
+      "text": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "link": "https://blog.cloudflare.com/consent-aware-rum-zaraz/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "track": "SRE",
       "source": "Datadog",
-      "text": "Evaluate voice and image agent quality with Datadog",
-      "link": "https://www.datadoghq.com/blog/audio-image-evaluators/"
+      "text": "Ship features faster with full product telemetry using Agentic Tracking Plans",
+      "link": "https://www.datadoghq.com/blog/agentic-tracking-plans-product-analytics/"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-11-12",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
-      "link": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "Martin Fowler",
+      "text": "Bliki: Generated Glossary",
+      "link": "https://martinfowler.com/bliki/GeneratedGlossary.html"
     },
     {
       "date": "2026-12-10",
       "track": "News",
-      "source": "The Verge",
-      "text": "Xiaomi 18 boasts the best of the 18 Pro's camera",
-      "link": "https://www.theverge.com/tech/1053560/xiaomi-18-launch-china-cameras-specs-price"
+      "source": "TechCrunch AI",
+      "text": "Here is Jensen Huang's plan to stop Nvidia chip diversion",
+      "link": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     }
   ]
 }
