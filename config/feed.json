@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "track": "AI",
-      "source": "Hugging Face",
-      "text": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "link": "https://huggingface.co/blog/training-swarms-part-2"
+      "source": "Google AI",
+      "text": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
-      "date": "2026-11-19",
+      "date": "2026-12-10",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "What's new in AWS Transform – continuous modernization for re:Invent 2026",
-      "link": "https://aws.amazon.com/blogs/devops/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/"
+      "source": "Cloudflare",
+      "text": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-11-24",
       "track": "SRE",
       "source": "Rootly",
-      "text": "Agentic problems, agentic cures: a 2026 recap",
-      "link": "https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"
+      "text": "If AI writes the retrospective, does anyone learn?",
+      "link": "https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "track": "Systems",
-      "source": "LWN",
-      "text": "[$] Progress in the slow removal of high memory",
-      "link": "https://lwn.net/Articles/1111617/"
+      "source": "InfoQ",
+      "text": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
+      "link": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "The Download: An AI doomsday forecast and the end of gas stations",
-      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"
+      "source": "Ars Technica",
+      "text": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
     }
   ]
 }

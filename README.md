@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=35bf3be0" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=967da203" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://huggingface.co/blog/training-swarms-part-2"><img src="generated/feed-item-0.svg?v=a6fc5513" alt="AI — Hugging Face" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/whats-new-in-aws-transform-continuous-modernization-for-reinvent-2026/"><img src="generated/feed-item-1.svg?v=f446d49f" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"><img src="generated/feed-item-2.svg?v=8efbc4c3" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1111617/"><img src="generated/feed-item-3.svg?v=3d2a5169" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/"><img src="generated/feed-item-4.svg?v=8107d2b3" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"><img src="generated/feed-item-0.svg?v=f6ea3666" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://blog.cloudflare.com/introducing-cloud-workload-security/"><img src="generated/feed-item-1.svg?v=4ec49ab0" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"><img src="generated/feed-item-2.svg?v=e8936299" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=03615e8e" alt="Systems — InfoQ" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"><img src="generated/feed-item-4.svg?v=a7958709" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
