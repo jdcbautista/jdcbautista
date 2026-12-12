@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-10",
-      "track": "AI",
-      "source": "Google AI",
-      "text": "New updates to SynthID Detector",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-    },
-    {
-      "date": "2026-12-10",
-      "track": "Cloud",
-      "source": "Cloudflare",
-      "text": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "link": "https://blog.cloudflare.com/introducing-cloud-workload-security/"
-    },
-    {
-      "date": "2026-11-24",
-      "track": "SRE",
-      "source": "Rootly",
-      "text": "If AI writes the retrospective, does anyone learn?",
-      "link": "https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"
-    },
-    {
       "date": "2026-12-11",
+      "track": "AI",
+      "source": "OpenAI",
+      "text": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "date": "2026-12-03",
+      "track": "Cloud",
+      "source": "HashiCorp",
+      "text": "From cryptographic risk to crypto-agility in five stages",
+      "link": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"
+    },
+    {
+      "date": "2026-11-16",
+      "track": "SRE",
+      "source": "SRE Weekly",
+      "text": "SRE Weekly Issue #543",
+      "link": "https://sreweekly.com/sre-weekly-issue-543/"
+    },
+    {
+      "date": "2026-12-07",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "GitLab 19.6 Expands Agentic Development with Greater AI Governance and Automated Security",
-      "link": "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "Stack Overflow",
+      "text": "Why git blame is not enough to trace a production bug",
+      "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/"
     },
     {
       "date": "2026-12-11",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "link": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+      "source": "MIT Tech Review",
+      "text": "Four not-quite-breakthroughs that will shape 2027",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
     }
   ]
 }

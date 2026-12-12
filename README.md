@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"><img src="generated/feed-item-0.svg?v=f6ea3666" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/introducing-cloud-workload-security/"><img src="generated/feed-item-1.svg?v=4ec49ab0" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/if-ai-writes-the-retrospective-does-anyone-learn"><img src="generated/feed-item-2.svg?v=e8936299" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=03615e8e" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"><img src="generated/feed-item-4.svg?v=a7958709" alt="News — Ars Technica" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/introducing-gpt-6-3-astra"><img src="generated/feed-item-0.svg?v=4d0015fe" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"><img src="generated/feed-item-1.svg?v=136c64b2" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://sreweekly.com/sre-weekly-issue-543/"><img src="generated/feed-item-2.svg?v=c4aac0f5" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/"><img src="generated/feed-item-3.svg?v=fb6190a5" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"><img src="generated/feed-item-4.svg?v=494e3283" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
