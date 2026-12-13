@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=967da203" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=3da3caed" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -39,10 +39,10 @@
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
 --><a href="https://openai.com/index/introducing-gpt-6-3-astra"><img src="generated/feed-item-0.svg?v=4d0015fe" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"><img src="generated/feed-item-1.svg?v=136c64b2" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://sreweekly.com/sre-weekly-issue-543/"><img src="generated/feed-item-2.svg?v=c4aac0f5" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/"><img src="generated/feed-item-3.svg?v=fb6190a5" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"><img src="generated/feed-item-4.svg?v=494e3283" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/"><img src="generated/feed-item-1.svg?v=b1a68e5d" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"><img src="generated/feed-item-2.svg?v=8efbc4c3" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/articles/data-contracts.html"><img src="generated/feed-item-3.svg?v=6283189e" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"><img src="generated/feed-item-4.svg?v=dec9a0de" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
