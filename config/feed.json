@@ -10,32 +10,32 @@
       "link": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "date": "2026-12-03",
-      "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "From cryptographic risk to crypto-agility in five stages",
-      "link": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"
-    },
-    {
       "date": "2026-11-16",
-      "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #543",
-      "link": "https://sreweekly.com/sre-weekly-issue-543/"
+      "track": "Cloud",
+      "source": "Kubernetes",
+      "text": "Scheduling the removal of the kube-proxy IPVS backend",
+      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
     },
     {
-      "date": "2026-12-07",
+      "date": "2026-12-04",
+      "track": "SRE",
+      "source": "Rootly",
+      "text": "Agentic problems, agentic cures: a 2026 recap",
+      "link": "https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"
+    },
+    {
+      "date": "2026-11-18",
       "track": "Systems",
-      "source": "Stack Overflow",
-      "text": "Why git blame is not enough to trace a production bug",
-      "link": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/"
+      "source": "Martin Fowler",
+      "text": "Data Contracts",
+      "link": "https://martinfowler.com/articles/data-contracts.html"
     },
     {
       "date": "2026-12-11",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "Four not-quite-breakthroughs that will shape 2027",
-      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+      "source": "Ars Technica",
+      "text": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
     }
   ]
 }
