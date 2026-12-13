@@ -6,8 +6,8 @@
       "date": "2026-12-11",
       "track": "AI",
       "source": "OpenAI",
-      "text": "Introducing GPT‑6.3 Astra",
-      "link": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
       "date": "2026-11-16",
@@ -17,25 +17,25 @@
       "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
     },
     {
-      "date": "2026-12-04",
+      "date": "2026-11-08",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "Agentic problems, agentic cures: a 2026 recap",
-      "link": "https://rootly.com/blog/agentic-problems-agentic-cures-2026-recap"
+      "source": "SRE Weekly",
+      "text": "SRE Weekly Issue #542",
+      "link": "https://sreweekly.com/sre-weekly-issue-542/"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-11",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Data Contracts",
-      "link": "https://martinfowler.com/articles/data-contracts.html"
+      "source": "LWN",
+      "text": "OpenWrt changes its security policy",
+      "link": "https://lwn.net/Articles/1112900/"
     },
     {
       "date": "2026-12-11",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+      "source": "MIT Tech Review",
+      "text": "Four not-quite-breakthroughs that will shape 2027",
+      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
     }
   ]
 }
