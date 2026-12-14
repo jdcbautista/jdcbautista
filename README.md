@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"><img src="generated/feed-item-0.svg?v=c4c9b2bd" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/"><img src="generated/feed-item-1.svg?v=5d55bdda" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/pqc-transition/"><img src="generated/feed-item-2.svg?v=a23a12cd" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/fragments/2026-12-05.html"><img src="generated/feed-item-3.svg?v=94350f17" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://colo.to/vtv.html"><img src="generated/feed-item-4.svg?v=27bedf5b" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/investing-in-san-francisco-housing"><img src="generated/feed-item-0.svg?v=23965962" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"><img src="generated/feed-item-1.svg?v=bfe6ded1" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"><img src="generated/feed-item-2.svg?v=43caf92d" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1112689/"><img src="generated/feed-item-3.svg?v=df66476c" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"><img src="generated/feed-item-4.svg?v=8a95d9f2" alt="News — The Verge" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
