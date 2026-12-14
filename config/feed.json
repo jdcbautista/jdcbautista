@@ -5,37 +5,37 @@
     {
       "date": "2026-12-10",
       "track": "AI",
-      "source": "Google AI",
-      "text": "Playground is expanding to more countries and languages around the world.",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+      "source": "OpenAI",
+      "text": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-11-30",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "Announcing custom execution roles for AWS CloudFormation StackSets",
-      "link": "https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/"
+      "source": "HashiCorp",
+      "text": "Boundary 1.2 secures and enforces guardrails for AI agent access",
+      "link": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-09",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Managing your post-quantum cryptography transition",
-      "link": "https://www.datadoghq.com/blog/pqc-transition/"
+      "source": "Grafana",
+      "text": "Human review in Agent Observability: new functionality for when a judge isn't enough",
+      "link": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"
     },
     {
-      "date": "2026-12-05",
+      "date": "2026-12-11",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: December 5",
-      "link": "https://martinfowler.com/fragments/2026-12-05.html"
+      "source": "LWN",
+      "text": "[$] Better response time on heterogeneous systems",
+      "link": "https://lwn.net/Articles/1112689/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-13",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
-      "link": "https://colo.to/vtv.html"
+      "source": "The Verge",
+      "text": "First Love is the most charming synth I've played in a long time",
+      "link": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"
     }
   ]
 }
