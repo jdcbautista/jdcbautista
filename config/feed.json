@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      "source": "Google AI",
+      "text": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-11-20",
       "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "Scheduling the removal of the kube-proxy IPVS backend",
-      "link": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/"
+      "source": "AWS DevOps",
+      "text": "Announcing custom execution roles for AWS CloudFormation StackSets",
+      "link": "https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/"
     },
     {
-      "date": "2026-11-08",
+      "date": "2026-12-10",
       "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #542",
-      "link": "https://sreweekly.com/sre-weekly-issue-542/"
+      "source": "Datadog",
+      "text": "Managing your post-quantum cryptography transition",
+      "link": "https://www.datadoghq.com/blog/pqc-transition/"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-05",
       "track": "Systems",
-      "source": "LWN",
-      "text": "OpenWrt changes its security policy",
-      "link": "https://lwn.net/Articles/1112900/"
+      "source": "Martin Fowler",
+      "text": "Fragments: December 5",
+      "link": "https://martinfowler.com/fragments/2026-12-05.html"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "Four not-quite-breakthroughs that will shape 2027",
-      "link": "https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"
+      "source": "Hacker News",
+      "text": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "link": "https://colo.to/vtv.html"
     }
   ]
 }

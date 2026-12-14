@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=3da3caed" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=bbf7b5c5" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/business/customer-stories/mozilla-firefox-security"><img src="generated/feed-item-0.svg?v=9a8b9b51" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/"><img src="generated/feed-item-1.svg?v=b1a68e5d" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://sreweekly.com/sre-weekly-issue-542/"><img src="generated/feed-item-2.svg?v=7359ef8d" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1112900/"><img src="generated/feed-item-3.svg?v=0936fbf4" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/11/1152143/2027-breakthroughs-organ-preservation-tech/"><img src="generated/feed-item-4.svg?v=494e3283" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"><img src="generated/feed-item-0.svg?v=c4c9b2bd" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/"><img src="generated/feed-item-1.svg?v=5d55bdda" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/pqc-transition/"><img src="generated/feed-item-2.svg?v=a23a12cd" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/fragments/2026-12-05.html"><img src="generated/feed-item-3.svg?v=94350f17" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://colo.to/vtv.html"><img src="generated/feed-item-4.svg?v=27bedf5b" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
