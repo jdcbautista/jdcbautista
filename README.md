@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=bbf7b5c5" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=d39e48b4" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/investing-in-san-francisco-housing"><img src="generated/feed-item-0.svg?v=23965962" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"><img src="generated/feed-item-1.svg?v=bfe6ded1" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"><img src="generated/feed-item-2.svg?v=43caf92d" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1112689/"><img src="generated/feed-item-3.svg?v=df66476c" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"><img src="generated/feed-item-4.svg?v=8a95d9f2" alt="News — The Verge" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/"><img src="generated/feed-item-0.svg?v=02f161a9" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"><img src="generated/feed-item-1.svg?v=0a7f85da" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/how-to-catch-expiring-tls-certificates-on-azure-application-gateway"><img src="generated/feed-item-2.svg?v=d422c9b3" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/"><img src="generated/feed-item-3.svg?v=c8aa65b2" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://taggart-tech.com/edge/"><img src="generated/feed-item-4.svg?v=047a3132" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>

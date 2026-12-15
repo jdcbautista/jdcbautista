@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-14",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing"
+      "source": "Simon Willison",
+      "text": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-10-29",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Boundary 1.2 secures and enforces guardrails for AI agent access",
-      "link": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"
+      "source": "Kubernetes",
+      "text": "From Working Group to SIG Architecture: spotlight on AI Conformance",
+      "link": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-11-25",
       "track": "SRE",
-      "source": "Grafana",
-      "text": "Human review in Agent Observability: new functionality for when a judge isn't enough",
-      "link": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"
+      "source": "Gremlin",
+      "text": "How to catch expiring TLS certificates on Azure Application Gateway",
+      "link": "https://www.gremlin.com/blog/how-to-catch-expiring-tls-certificates-on-azure-application-gateway"
     },
     {
       "date": "2026-12-11",
       "track": "Systems",
-      "source": "LWN",
-      "text": "[$] Better response time on heterogeneous systems",
-      "link": "https://lwn.net/Articles/1112689/"
+      "source": "Stack Overflow",
+      "text": "Turning watts into tokens without melting the rack",
+      "link": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "track": "News",
-      "source": "The Verge",
-      "text": "First Love is the most charming synth I've played in a long time",
-      "link": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"
+      "source": "Hacker News",
+      "text": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "link": "https://taggart-tech.com/edge/"
     }
   ]
 }
