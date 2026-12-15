@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/14/sarah-drasner/"><img src="generated/feed-item-0.svg?v=02f161a9" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"><img src="generated/feed-item-1.svg?v=0a7f85da" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/how-to-catch-expiring-tls-certificates-on-azure-application-gateway"><img src="generated/feed-item-2.svg?v=d422c9b3" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/"><img src="generated/feed-item-3.svg?v=c8aa65b2" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://taggart-tech.com/edge/"><img src="generated/feed-item-4.svg?v=047a3132" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"><img src="generated/feed-item-0.svg?v=f6ea3666" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat"><img src="generated/feed-item-1.svg?v=da145192" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/"><img src="generated/feed-item-2.svg?v=3da41e24" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1114185/"><img src="generated/feed-item-3.svg?v=c90b7c2f" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"><img src="generated/feed-item-4.svg?v=df860e8c" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>

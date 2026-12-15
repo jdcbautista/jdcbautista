@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-14",
+      "date": "2026-12-10",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "Quoting Sarah Drasner",
-      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
-    },
-    {
-      "date": "2026-10-29",
-      "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "From Working Group to SIG Architecture: spotlight on AI Conformance",
-      "link": "https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/"
-    },
-    {
-      "date": "2026-11-25",
-      "track": "SRE",
-      "source": "Gremlin",
-      "text": "How to catch expiring TLS certificates on Azure Application Gateway",
-      "link": "https://www.gremlin.com/blog/how-to-catch-expiring-tls-certificates-on-azure-application-gateway"
+      "source": "Google AI",
+      "text": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
       "date": "2026-12-11",
+      "track": "Cloud",
+      "source": "HashiCorp",
+      "text": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+      "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat"
+    },
+    {
+      "date": "2026-12-10",
+      "track": "SRE",
+      "source": "Grafana",
+      "text": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "link": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/"
+    },
+    {
+      "date": "2026-12-15",
       "track": "Systems",
-      "source": "Stack Overflow",
-      "text": "Turning watts into tokens without melting the rack",
-      "link": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/"
+      "source": "LWN",
+      "text": "Local privilege escalation via AccountsService and shadow-utils",
+      "link": "https://lwn.net/Articles/1114185/"
     },
     {
       "date": "2026-12-15",
       "track": "News",
       "source": "Hacker News",
-      "text": "Kill Your Darlings: Your Network Edge Needs to Go",
-      "link": "https://taggart-tech.com/edge/"
+      "text": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
     }
   ]
 }
