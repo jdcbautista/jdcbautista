@@ -3,25 +3,25 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "track": "AI",
-      "source": "Google AI",
-      "text": "New updates to SynthID Detector",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      "source": "OpenAI",
+      "text": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-01",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
-      "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat"
+      "source": "Kubernetes",
+      "text": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/"
     },
     {
       "date": "2026-12-10",
       "track": "SRE",
       "source": "Grafana",
-      "text": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
-      "link": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/"
+      "text": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+      "link": "https://grafana.com/blog/introducing-gavel-1/"
     },
     {
       "date": "2026-12-15",
@@ -33,9 +33,9 @@
     {
       "date": "2026-12-15",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Meta is ripping books apart to scan them in bid to catch up with competitors",
-      "link": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523"
+      "source": "MIT Tech Review",
+      "text": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
     }
   ]
 }
