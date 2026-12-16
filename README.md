@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/enterprise-ai-in-2027"><img src="generated/feed-item-0.svg?v=373d7978" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/"><img src="generated/feed-item-1.svg?v=3fc8ee0a" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/introducing-gavel-1/"><img src="generated/feed-item-2.svg?v=b8729adc" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1114185/"><img src="generated/feed-item-3.svg?v=c90b7c2f" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"><img src="generated/feed-item-4.svg?v=cc11463f" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"><img src="generated/feed-item-0.svg?v=5131d5b5" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"><img src="generated/feed-item-1.svg?v=bfe6ded1" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/its-azures-outage-but-its-still-your-incident"><img src="generated/feed-item-2.svg?v=5caa9e24" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"><img src="generated/feed-item-3.svg?v=c1d6185f" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"><img src="generated/feed-item-4.svg?v=c9907c05" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
