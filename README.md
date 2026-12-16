@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"><img src="generated/feed-item-0.svg?v=5131d5b5" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"><img src="generated/feed-item-1.svg?v=bfe6ded1" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/its-azures-outage-but-its-still-your-incident"><img src="generated/feed-item-2.svg?v=5caa9e24" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"><img src="generated/feed-item-3.svg?v=c1d6185f" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"><img src="generated/feed-item-4.svg?v=c9907c05" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"><img src="generated/feed-item-0.svg?v=fb14d666" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"><img src="generated/feed-item-1.svg?v=bb578269" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"><img src="generated/feed-item-2.svg?v=ba244f99" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"><img src="generated/feed-item-3.svg?v=e1abc475" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"><img src="generated/feed-item-4.svg?v=71631349" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>

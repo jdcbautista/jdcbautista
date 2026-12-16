@@ -5,37 +5,37 @@
     {
       "date": "2026-12-15",
       "track": "AI",
-      "source": "Google AI",
-      "text": "How scientists really use AI, according to new data",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+      "source": "Simon Willison",
+      "text": "datasette-agent-sandbox-sprites 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-08",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Boundary 1.2 secures and enforces guardrails for AI agent access",
-      "link": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"
+      "source": "AWS DevOps",
+      "text": "Viral month data transfer costs on the new AWS Amplify and other hosts",
+      "link": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"
     },
     {
       "date": "2026-12-14",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "It's Azure's outage, but it's still your incident",
-      "link": "https://rootly.com/blog/its-azures-outage-but-its-still-your-incident"
+      "source": "Gremlin",
+      "text": "Keeping Kubernetes workloads ready for traffic spikes with Horizontal Pod Autoscalers",
+      "link": "https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-10",
       "track": "Systems",
       "source": "Stack Overflow",
-      "text": "Data is a civil liberties issue",
-      "link": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/"
+      "text": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+      "link": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "track": "News",
       "source": "TechCrunch AI",
-      "text": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+      "text": "State AGs say they don't need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
     }
   ]
 }
