@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+      "source": "Google AI",
+      "text": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-16",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "Viral month data transfer costs on the new AWS Amplify and other hosts",
-      "link": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"
+      "source": "Kubernetes",
+      "text": "Kubernetes v1.38: The Lotus of the Heart",
+      "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "track": "SRE",
-      "source": "Gremlin",
-      "text": "Keeping Kubernetes workloads ready for traffic spikes with Horizontal Pod Autoscalers",
-      "link": "https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"
+      "source": "Datadog",
+      "text": "Govern AI agent tool calls with Datadog AI Gateway",
+      "link": "https://www.datadoghq.com/blog/ai-gateway-tool-policies/"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-06",
       "track": "Systems",
-      "source": "Stack Overflow",
-      "text": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
-      "link": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"
+      "source": "Martin Fowler",
+      "text": "Fragments: December 5",
+      "link": "https://martinfowler.com/fragments/2026-12-05.html"
     },
     {
       "date": "2026-12-16",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "State AGs say they don't need new laws to rein in frontier AI",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+      "source": "Ars Technica",
+      "text": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
     }
   ]
 }
