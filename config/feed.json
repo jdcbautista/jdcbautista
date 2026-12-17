@@ -5,37 +5,37 @@
     {
       "date": "2026-12-16",
       "track": "AI",
-      "source": "Google AI",
-      "text": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+      "source": "Simon Willison",
+      "text": "datasette 1.0a49",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "Kubernetes v1.38: The Lotus of the Heart",
-      "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+      "source": "CNCF",
+      "text": "The platform must account for what its agents do",
+      "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-14",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Govern AI agent tool calls with Datadog AI Gateway",
-      "link": "https://www.datadoghq.com/blog/ai-gateway-tool-policies/"
+      "source": "Rootly",
+      "text": "Communication strategies for incident commanders",
+      "link": "https://rootly.com/blog/communication-strategies-for-incident-commanders"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-17",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: December 5",
-      "link": "https://martinfowler.com/fragments/2026-12-05.html"
+      "source": "LWN",
+      "text": "Security updates for Thursday",
+      "link": "https://lwn.net/Articles/1114731/"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
-      "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+      "source": "MIT Tech Review",
+      "text": "Why is the world so worried about China's control of rare earths?",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
     }
   ]
 }

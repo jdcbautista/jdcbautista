@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"><img src="generated/feed-item-0.svg?v=61fed8c7" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"><img src="generated/feed-item-1.svg?v=fa188c35" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/ai-gateway-tool-policies/"><img src="generated/feed-item-2.svg?v=f04d48c2" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/fragments/2026-12-05.html"><img src="generated/feed-item-3.svg?v=8c1c19f3" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"><img src="generated/feed-item-4.svg?v=ab007f70" alt="News — Ars Technica" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/16/datasette/"><img src="generated/feed-item-0.svg?v=2c614dcd" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"><img src="generated/feed-item-1.svg?v=e9463270" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/communication-strategies-for-incident-commanders"><img src="generated/feed-item-2.svg?v=897e14b4" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1114731/"><img src="generated/feed-item-3.svg?v=8b4b3b2f" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"><img src="generated/feed-item-4.svg?v=a40e27ea" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
