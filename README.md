@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=e83379fc" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=83b24237" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"><img src="generated/feed-item-0.svg?v=fb14d666" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"><img src="generated/feed-item-1.svg?v=bb578269" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"><img src="generated/feed-item-2.svg?v=ba244f99" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/"><img src="generated/feed-item-3.svg?v=e1abc475" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"><img src="generated/feed-item-4.svg?v=71631349" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"><img src="generated/feed-item-0.svg?v=61fed8c7" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"><img src="generated/feed-item-1.svg?v=fa188c35" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/ai-gateway-tool-policies/"><img src="generated/feed-item-2.svg?v=f04d48c2" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/fragments/2026-12-05.html"><img src="generated/feed-item-3.svg?v=8c1c19f3" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"><img src="generated/feed-item-4.svg?v=ab007f70" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
