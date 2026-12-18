@@ -3,11 +3,11 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+      "source": "Google AI",
+      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
     },
     {
       "date": "2026-12-17",
@@ -17,25 +17,25 @@
       "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-17",
       "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #543",
-      "link": "https://sreweekly.com/sre-weekly-issue-543/"
+      "source": "Datadog",
+      "text": "Monitor Tensormesh Platform inference with Datadog",
+      "link": "https://www.datadoghq.com/blog/monitor-tensormesh-inference/"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-14",
       "track": "Systems",
-      "source": "LWN",
-      "text": "Security updates for Thursday",
-      "link": "https://lwn.net/Articles/1114731/"
+      "source": "Stack Overflow",
+      "text": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+      "link": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/"
     },
     {
       "date": "2026-12-18",
       "track": "News",
-      "source": "The Verge",
-      "text": "Meta's massive AI data center is putting Congress' new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      "source": "Hacker News",
+      "text": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/"
     }
   ]
 }
