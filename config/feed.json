@@ -5,23 +5,23 @@
     {
       "date": "2026-12-16",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette 1.0a49",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette/"
+      "source": "OpenAI",
+      "text": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-17",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "The platform must account for what its agents do",
-      "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
+      "source": "AWS DevOps",
+      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-11-16",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "Communication strategies for incident commanders",
-      "link": "https://rootly.com/blog/communication-strategies-for-incident-commanders"
+      "source": "SRE Weekly",
+      "text": "SRE Weekly Issue #543",
+      "link": "https://sreweekly.com/sre-weekly-issue-543/"
     },
     {
       "date": "2026-12-17",
@@ -31,11 +31,11 @@
       "link": "https://lwn.net/Articles/1114731/"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "Why is the world so worried about China's control of rare earths?",
-      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/"
+      "source": "The Verge",
+      "text": "Meta's massive AI data center is putting Congress' new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     }
   ]
 }
