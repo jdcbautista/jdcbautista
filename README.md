@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=26b71864" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=6e306e49" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -39,10 +39,10 @@
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
 --><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"><img src="generated/feed-item-0.svg?v=64429144" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"><img src="generated/feed-item-1.svg?v=9eabb506" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/monitor-tensormesh-inference/"><img src="generated/feed-item-2.svg?v=34b407eb" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/"><img src="generated/feed-item-3.svg?v=e03254bf" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://project-elyx.github.io/ATor/"><img src="generated/feed-item-4.svg?v=b08986a3" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/"><img src="generated/feed-item-1.svg?v=a465d4d0" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/"><img src="generated/feed-item-2.svg?v=7b059a0f" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=76b80c60" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"><img src="generated/feed-item-4.svg?v=358ba02c" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
