@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://huggingface.co/blog/mapping-evaluation-ecosystem"><img src="generated/feed-item-0.svg?v=b72d6b1e" alt="AI — Hugging Face" width="720" align="top" /></a><!--
---><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"><img src="generated/feed-item-1.svg?v=014dba2b" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/"><img src="generated/feed-item-2.svg?v=c7c4b351" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=6209e877" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"><img src="generated/feed-item-4.svg?v=5764cec6" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"><img src="generated/feed-item-0.svg?v=64429144" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"><img src="generated/feed-item-1.svg?v=e9463270" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://sreweekly.com/sre-weekly-issue-545/"><img src="generated/feed-item-2.svg?v=26eddca6" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=5d6d7bd6" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"><img src="generated/feed-item-4.svg?v=4a9ab3f4" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>

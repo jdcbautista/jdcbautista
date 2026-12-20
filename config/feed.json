@@ -5,37 +5,37 @@
     {
       "date": "2026-12-17",
       "track": "AI",
-      "source": "Hugging Face",
-      "text": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+      "source": "Google AI",
+      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-15",
       "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
-      "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"
+      "source": "CNCF",
+      "text": "The platform must account for what its agents do",
+      "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
+    },
+    {
+      "date": "2026-11-30",
+      "track": "SRE",
+      "source": "SRE Weekly",
+      "text": "SRE Weekly Issue #545",
+      "link": "https://sreweekly.com/sre-weekly-issue-545/"
+    },
+    {
+      "date": "2026-12-15",
+      "track": "Systems",
+      "source": "Netflix Tech",
+      "text": "How Netflix Sees Inside GenAI Requests",
+      "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
     },
     {
       "date": "2026-12-18",
-      "track": "SRE",
-      "source": "Datadog",
-      "text": "Troubleshoot Amazon ECS workloads from your AI agent with the Datadog MCP Server",
-      "link": "https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/"
-    },
-    {
-      "date": "2026-12-19",
-      "track": "Systems",
-      "source": "InfoQ",
-      "text": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
-      "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-      "date": "2026-12-17",
       "track": "News",
       "source": "MIT Tech Review",
-      "text": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
-      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
+      "text": "The Download: Changing Hollywood's longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
     }
   ]
 }
