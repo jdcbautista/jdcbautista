@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+      "source": "Hugging Face",
+      "text": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-08",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "What's on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
-      "link": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/"
-    },
-    {
-      "date": "2026-12-14",
-      "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #547",
-      "link": "https://sreweekly.com/sre-weekly-issue-547/"
+      "source": "Kubernetes",
+      "text": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "link": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"
     },
     {
       "date": "2026-12-18",
+      "track": "SRE",
+      "source": "Datadog",
+      "text": "Troubleshoot Amazon ECS workloads from your AI agent with the Datadog MCP Server",
+      "link": "https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/"
+    },
+    {
+      "date": "2026-12-19",
       "track": "Systems",
       "source": "InfoQ",
-      "text": "GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle",
-      "link": "https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "text": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+      "link": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-17",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+      "source": "MIT Tech Review",
+      "text": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+      "link": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"
     }
   ]
 }

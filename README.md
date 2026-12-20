@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=6e306e49" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=2e95ed7c" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"><img src="generated/feed-item-0.svg?v=a8de118e" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/"><img src="generated/feed-item-1.svg?v=95a9333d" alt="Cloud — CNCF" width="720" align="top" /></a><!--
---><a href="https://sreweekly.com/sre-weekly-issue-547/"><img src="generated/feed-item-2.svg?v=a5031120" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=114b3708" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"><img src="generated/feed-item-4.svg?v=2877f4ed" alt="News — Ars Technica" width="720" align="top" /></a><!--
+--><a href="https://huggingface.co/blog/mapping-evaluation-ecosystem"><img src="generated/feed-item-0.svg?v=b72d6b1e" alt="AI — Hugging Face" width="720" align="top" /></a><!--
+--><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"><img src="generated/feed-item-1.svg?v=014dba2b" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/amazon-ecs-datadog-mcp-server/"><img src="generated/feed-item-2.svg?v=c7c4b351" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=6209e877" alt="Systems — InfoQ" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/"><img src="generated/feed-item-4.svg?v=5764cec6" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
