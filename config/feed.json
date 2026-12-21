@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-18",
+      "date": "2026-11-30",
       "track": "AI",
-      "source": "Google AI",
-      "text": "Google's 2026 year in review: Research breakthroughs for the agentic era",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      "source": "Import AI",
+      "text": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-09",
       "track": "Cloud",
-      "source": "Kubernetes",
-      "text": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/"
+      "source": "AWS DevOps",
+      "text": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
+      "link": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-08",
       "track": "SRE",
       "source": "Gremlin",
-      "text": "Keeping Kubernetes workloads ready for traffic spikes with Horizontal Pod Autoscalers",
-      "link": "https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"
+      "text": "How to keep GCP load balancers from dropping in-flight requests",
+      "link": "https://www.gremlin.com/blog/keep-gcp-load-balancers-from-dropping-requests-connection-draining"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
-      "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "Stack Overflow",
+      "text": "Getting ready for 2026 results: A look back on Developer Survey findings",
+      "link": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"
     },
     {
-      "date": "2026-12-18",
+      "date": "2026-12-21",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "The shocking methane math of the data center boom",
-      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+      "source": "The Verge",
+      "text": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
     }
   ]
 }
