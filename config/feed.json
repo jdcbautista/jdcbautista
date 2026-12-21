@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "track": "AI",
       "source": "Google AI",
-      "text": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
+      "text": "Google's 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "track": "Cloud",
-      "source": "CNCF",
-      "text": "The platform must account for what its agents do",
-      "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/"
+      "source": "Kubernetes",
+      "text": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-14",
       "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #545",
-      "link": "https://sreweekly.com/sre-weekly-issue-545/"
+      "source": "Gremlin",
+      "text": "Keeping Kubernetes workloads ready for traffic spikes with Horizontal Pod Autoscalers",
+      "link": "https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-18",
       "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "How Netflix Sees Inside GenAI Requests",
-      "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
+      "source": "InfoQ",
+      "text": "QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production",
+      "link": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
       "date": "2026-12-18",
       "track": "News",
       "source": "MIT Tech Review",
-      "text": "The Download: Changing Hollywood's longevity narrative",
-      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
+      "text": "The shocking methane math of the data center boom",
+      "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
     }
   ]
 }
