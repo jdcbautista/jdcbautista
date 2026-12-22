@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-21",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
+      "source": "Simon Willison",
+      "text": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-21",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
-      "link": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/"
+      "source": "CNCF",
+      "text": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "link": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-21",
       "track": "SRE",
-      "source": "Gremlin",
-      "text": "How to keep GCP load balancers from dropping in-flight requests",
-      "link": "https://www.gremlin.com/blog/keep-gcp-load-balancers-from-dropping-requests-connection-draining"
+      "source": "Datadog",
+      "text": "Debug production during a code freeze with Live Debugger",
+      "link": "https://www.datadoghq.com/blog/debug-production-code-freeze/"
     },
     {
       "date": "2026-12-21",
       "track": "Systems",
-      "source": "Stack Overflow",
-      "text": "Getting ready for 2026 results: A look back on Developer Survey findings",
-      "link": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"
+      "source": "LWN",
+      "text": "[$] Some 7.4 kernel development statistics",
+      "link": "https://lwn.net/Articles/1114209/"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-18",
       "track": "News",
-      "source": "The Verge",
-      "text": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
+      "source": "MIT Tech Review",
+      "text": "The Download: Changing Hollywood's longevity narrative",
+      "link": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
     }
   ]
 }
