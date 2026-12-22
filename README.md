@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=6491ad93" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=c2b7c4a0" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"><img src="generated/feed-item-0.svg?v=022bab92" alt="AI — Import AI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/"><img src="generated/feed-item-1.svg?v=eabe0ba5" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/keep-gcp-load-balancers-from-dropping-requests-connection-draining"><img src="generated/feed-item-2.svg?v=97dad27c" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/"><img src="generated/feed-item-3.svg?v=9e194a12" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
---><a href="https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"><img src="generated/feed-item-4.svg?v=15d08fa9" alt="News — The Verge" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/21/claude-5-6/"><img src="generated/feed-item-0.svg?v=ae393354" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/"><img src="generated/feed-item-1.svg?v=4d4944a1" alt="Cloud — CNCF" width="720" align="top" /></a><!--
+--><a href="https://www.datadoghq.com/blog/debug-production-code-freeze/"><img src="generated/feed-item-2.svg?v=65454bf1" alt="SRE — Datadog" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1114209/"><img src="generated/feed-item-3.svg?v=7cb6977a" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"><img src="generated/feed-item-4.svg?v=4a9ab3f4" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
