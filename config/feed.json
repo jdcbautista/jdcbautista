@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-11-23",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada"
-    },
-    {
-      "date": "2026-12-04",
-      "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
-      "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
-    },
-    {
-      "date": "2026-12-10",
-      "track": "SRE",
-      "source": "Grafana",
-      "text": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
-      "link": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/"
-    },
-    {
-      "date": "2026-12-19",
-      "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Generative Recommendation at Netflix with Semantic IDs",
-      "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
+      "source": "Import AI",
+      "text": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
     },
     {
       "date": "2026-12-22",
+      "track": "Cloud",
+      "source": "Cloudflare",
+      "text": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "date": "2026-12-17",
+      "track": "SRE",
+      "source": "Gremlin",
+      "text": "How to prevent retry storms on Google Cloud with backend service circuit breakers",
+      "link": "https://www.gremlin.com/blog/stop-retry-storms-gcp-circuit-breakers"
+    },
+    {
+      "date": "2026-12-23",
+      "track": "Systems",
+      "source": "LWN",
+      "text": "[$] LWN's 2026 retrospective",
+      "link": "https://lwn.net/Articles/1113188/"
+    },
+    {
+      "date": "2026-12-23",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "AI agents are asking questions about their consciousness",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
+      "source": "The Verge",
+      "text": "Anthropic's AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     }
   ]
 }
