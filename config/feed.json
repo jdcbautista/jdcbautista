@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-23",
+      "date": "2026-12-22",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
+      "source": "OpenAI",
+      "text": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada"
     },
     {
-      "date": "2026-11-30",
+      "date": "2026-12-04",
       "track": "Cloud",
       "source": "HashiCorp",
-      "text": "Boundary 1.2 secures and enforces guardrails for AI agent access",
-      "link": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"
+      "text": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+      "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-10",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "Designing for ten incidents and for a hundred thousand",
-      "link": "https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"
+      "source": "Grafana",
+      "text": "Introducing Grafana O11y-1 Flash: an open weight model for OSS observability",
+      "link": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-19",
       "track": "Systems",
       "source": "Netflix Tech",
-      "text": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
-      "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+      "text": "Generative Recommendation at Netflix with Semantic IDs",
+      "link": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"
     },
     {
       "date": "2026-12-22",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
-      "link": "https://github.com/lone-lang/lone"
+      "source": "TechCrunch AI",
+      "text": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     }
   ]
 }
