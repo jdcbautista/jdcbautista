@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=c2b7c4a0" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=c4d5e1a7" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"><img src="generated/feed-item-0.svg?v=df19784b" alt="AI — Import AI" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access"><img src="generated/feed-item-1.svg?v=bfe6ded1" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"><img src="generated/feed-item-2.svg?v=cd97278d" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=84b06ad1" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
---><a href="https://github.com/lone-lang/lone"><img src="generated/feed-item-4.svg?v=06ccc1fa" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/opening-an-openai-office-in-canada"><img src="generated/feed-item-0.svg?v=57b6ec2f" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"><img src="generated/feed-item-1.svg?v=d51d25f4" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/introducing-grafana-o11y-1-flash/"><img src="generated/feed-item-2.svg?v=3da41e24" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=70539d53" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"><img src="generated/feed-item-4.svg?v=23216349" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
