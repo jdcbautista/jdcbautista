@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=c4d5e1a7" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=a364ddba" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"><img src="generated/feed-item-0.svg?v=df19784b" alt="AI — Import AI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"><img src="generated/feed-item-1.svg?v=6c0f751c" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/stop-retry-storms-gcp-circuit-breakers"><img src="generated/feed-item-2.svg?v=ec43290a" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1113188/"><img src="generated/feed-item-3.svg?v=34526e2b" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"><img src="generated/feed-item-4.svg?v=c892b851" alt="News — The Verge" width="720" align="top" /></a><!--
+--><a href="https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"><img src="generated/feed-item-0.svg?v=022bab92" alt="AI — Import AI" width="720" align="top" /></a><!--
+--><a href="https://blog.cloudflare.com/autonomous-waf/"><img src="generated/feed-item-1.svg?v=5d1ba5ae" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"><img src="generated/feed-item-2.svg?v=43caf92d" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=f1fe3b9b" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"><img src="generated/feed-item-4.svg?v=d3491719" alt="News — The Verge" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
