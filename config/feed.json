@@ -3,18 +3,18 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-21",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "link": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"
+      "source": "Google AI",
+      "text": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
     },
     {
       "date": "2026-12-22",
       "track": "Cloud",
       "source": "Cloudflare",
-      "text": "Introducing Autonomous WAF: The attack is in the pattern",
-      "link": "https://blog.cloudflare.com/autonomous-waf/"
+      "text": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
     },
     {
       "date": "2026-12-09",
@@ -24,18 +24,18 @@
       "link": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-15",
       "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Building a Real-Time Ads Entity Graph",
-      "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+      "source": "Martin Fowler",
+      "text": "Fragments: December 15",
+      "link": "https://martinfowler.com/fragments/2026-12-15.html"
     },
     {
       "date": "2026-12-23",
       "track": "News",
-      "source": "The Verge",
-      "text": "SpaceX says it deliberately slowed Starlink in Ukraine 'to prevent misuse'",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+      "source": "TechCrunch AI",
+      "text": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     }
   ]
 }
