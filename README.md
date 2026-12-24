@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/"><img src="generated/feed-item-0.svg?v=022bab92" alt="AI — Import AI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/autonomous-waf/"><img src="generated/feed-item-1.svg?v=5d1ba5ae" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"><img src="generated/feed-item-0.svg?v=8ac5617b" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"><img src="generated/feed-item-1.svg?v=6c0f751c" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
 --><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"><img src="generated/feed-item-2.svg?v=43caf92d" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=f1fe3b9b" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
---><a href="https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"><img src="generated/feed-item-4.svg?v=d3491719" alt="News — The Verge" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/fragments/2026-12-15.html"><img src="generated/feed-item-3.svg?v=0dc7c155" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"><img src="generated/feed-item-4.svg?v=1ac66eca" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
