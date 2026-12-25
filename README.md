@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=a364ddba" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=2f47b238" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"><img src="generated/feed-item-0.svg?v=8ac5617b" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"><img src="generated/feed-item-1.svg?v=6c0f751c" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"><img src="generated/feed-item-2.svg?v=43caf92d" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/fragments/2026-12-15.html"><img src="generated/feed-item-3.svg?v=0dc7c155" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"><img src="generated/feed-item-4.svg?v=1ac66eca" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/"><img src="generated/feed-item-0.svg?v=f8fee2be" alt="AI — Import AI" width="720" align="top" /></a><!--
+--><a href="https://blog.cloudflare.com/dos-protection-stun-turn/"><img src="generated/feed-item-1.svg?v=a6d4867f" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/introducing-gavel-1/"><img src="generated/feed-item-2.svg?v=b8729adc" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/fragments/2026-12-05.html"><img src="generated/feed-item-3.svg?v=8c1c19f3" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"><img src="generated/feed-item-4.svg?v=f4a87ad5" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>

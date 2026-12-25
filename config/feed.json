@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-21",
+      "date": "2026-11-09",
       "track": "AI",
-      "source": "Google AI",
-      "text": "70 of our most helpful tips and prompts of 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+      "source": "Import AI",
+      "text": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/"
     },
     {
       "date": "2026-12-22",
       "track": "Cloud",
       "source": "Cloudflare",
-      "text": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "link": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+      "text": "How we built UDP flood protection for Cloudflare Realtime",
+      "link": "https://blog.cloudflare.com/dos-protection-stun-turn/"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "track": "SRE",
       "source": "Grafana",
-      "text": "Human review in Agent Observability: new functionality for when a judge isn't enough",
-      "link": "https://grafana.com/blog/human-review-in-agent-observability-new-functionality-for-when-a-judge-isn-t-enough/"
+      "text": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
+      "link": "https://grafana.com/blog/introducing-gavel-1/"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-06",
       "track": "Systems",
       "source": "Martin Fowler",
-      "text": "Fragments: December 15",
-      "link": "https://martinfowler.com/fragments/2026-12-15.html"
+      "text": "Fragments: December 5",
+      "link": "https://martinfowler.com/fragments/2026-12-05.html"
     },
     {
       "date": "2026-12-23",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      "source": "Ars Technica",
+      "text": "In Memoriam: Our top 12 Clint Eastwood films",
+      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
     }
   ]
 }
