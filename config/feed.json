@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-09",
+      "date": "2026-11-16",
       "track": "AI",
       "source": "Import AI",
-      "text": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-      "link": "https://jack-clark.net/2026/11/09/import-ai-480-self-sustaining-space-economies-ai-for-science-progress-and-meta-builds-perfect-hands-for-a-superintelligence/"
+      "text": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/"
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-11",
       "track": "Cloud",
-      "source": "Cloudflare",
-      "text": "How we built UDP flood protection for Cloudflare Realtime",
-      "link": "https://blog.cloudflare.com/dos-protection-stun-turn/"
+      "source": "HashiCorp",
+      "text": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+      "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "track": "SRE",
-      "source": "Grafana",
-      "text": "Introducing Grafana Gavel-1: a decision model for observing your AI agents in Grafana Cloud and beyond",
-      "link": "https://grafana.com/blog/introducing-gavel-1/"
+      "source": "Datadog",
+      "text": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
+      "link": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/"
     },
     {
-      "date": "2026-12-06",
+      "date": "2026-12-25",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: December 5",
-      "link": "https://martinfowler.com/fragments/2026-12-05.html"
+      "source": "LWN",
+      "text": "Anacron backdoor discovered in Debian",
+      "link": "https://lwn.net/Articles/1116500/"
     },
     {
       "date": "2026-12-23",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "In Memoriam: Our top 12 Clint Eastwood films",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
+      "source": "MIT Tech Review",
+      "text": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
     }
   ]
 }
