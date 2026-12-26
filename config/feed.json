@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-16",
+      "date": "2026-12-21",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/"
+      "source": "Hugging Face",
+      "text": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-23",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
-      "link": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat"
+      "source": "CNCF",
+      "text": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+      "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-14",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Building the fastest, cheapest high-interactivity inference stack with BitsEvolve",
-      "link": "https://www.datadoghq.com/blog/ai/building-high-interactivity-inference-stack-with-bitsevolve/"
+      "source": "Rootly",
+      "text": "Communication strategies for incident commanders",
+      "link": "https://rootly.com/blog/communication-strategies-for-incident-commanders"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "track": "Systems",
-      "source": "LWN",
-      "text": "Anacron backdoor discovered in Debian",
-      "link": "https://lwn.net/Articles/1116500/"
+      "source": "InfoQ",
+      "text": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "link": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "track": "News",
       "source": "MIT Tech Review",
-      "text": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+      "text": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     }
   ]
 }
