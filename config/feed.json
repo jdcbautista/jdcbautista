@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "track": "AI",
-      "source": "Hugging Face",
-      "text": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+      "source": "OpenAI",
+      "text": "An update on OpenAI's approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "date": "2026-12-17",
+      "track": "Cloud",
+      "source": "AWS DevOps",
+      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
+    },
+    {
+      "date": "2026-12-16",
+      "track": "SRE",
+      "source": "Rootly",
+      "text": "Designing for ten incidents and for a hundred thousand",
+      "link": "https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"
+    },
+    {
+      "date": "2026-11-20",
+      "track": "Systems",
+      "source": "Martin Fowler",
+      "text": "Fragments: November 20",
+      "link": "https://martinfowler.com/fragments/2026-11-20.html"
     },
     {
       "date": "2026-12-23",
-      "track": "Cloud",
-      "source": "CNCF",
-      "text": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
-      "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/"
-    },
-    {
-      "date": "2026-12-14",
-      "track": "SRE",
-      "source": "Rootly",
-      "text": "Communication strategies for incident commanders",
-      "link": "https://rootly.com/blog/communication-strategies-for-incident-commanders"
-    },
-    {
-      "date": "2026-12-26",
-      "track": "Systems",
-      "source": "InfoQ",
-      "text": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
-      "link": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
-    },
-    {
-      "date": "2026-12-24",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+      "source": "The Verge",
+      "text": "One company says Congress just gave it a green light for deep-sea mining",
+      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
     }
   ]
 }

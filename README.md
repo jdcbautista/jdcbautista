@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2"><img src="generated/feed-item-0.svg?v=ff6ce60d" alt="AI — Hugging Face" width="720" align="top" /></a><!--
---><a href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/"><img src="generated/feed-item-1.svg?v=2b4e61d7" alt="Cloud — CNCF" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/communication-strategies-for-incident-commanders"><img src="generated/feed-item-2.svg?v=897e14b4" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=ba52b756" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"><img src="generated/feed-item-4.svg?v=b3759815" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/openai-safety-cases-update"><img src="generated/feed-item-0.svg?v=ee852aa7" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"><img src="generated/feed-item-1.svg?v=9eabb506" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"><img src="generated/feed-item-2.svg?v=cd97278d" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/fragments/2026-11-20.html"><img src="generated/feed-item-3.svg?v=9699c707" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"><img src="generated/feed-item-4.svg?v=dae587e9" alt="News — The Verge" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
