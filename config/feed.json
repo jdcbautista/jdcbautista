@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-18",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "An update on OpenAI's approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update"
+      "source": "Google AI",
+      "text": "Google's 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-04",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
-      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
+      "source": "HashiCorp",
+      "text": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+      "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-11-30",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "Designing for ten incidents and for a hundred thousand",
-      "link": "https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"
+      "source": "SRE Weekly",
+      "text": "SRE Weekly Issue #545",
+      "link": "https://sreweekly.com/sre-weekly-issue-545/"
     },
     {
-      "date": "2026-11-20",
+      "date": "2026-12-21",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: November 20",
-      "link": "https://martinfowler.com/fragments/2026-11-20.html"
+      "source": "Netflix Tech",
+      "text": "Building a Real-Time Ads Entity Graph",
+      "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "track": "News",
       "source": "The Verge",
-      "text": "One company says Congress just gave it a green light for deep-sea mining",
-      "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+      "text": "Jensen Huang and the dark side of the founder myth",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     }
   ]
 }
