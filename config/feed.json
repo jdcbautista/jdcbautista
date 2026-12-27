@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-18",
+      "date": "2026-12-27",
       "track": "AI",
-      "source": "Google AI",
-      "text": "Google's 2026 year in review: Research breakthroughs for the agentic era",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-    },
-    {
-      "date": "2026-12-04",
-      "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
-      "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
-    },
-    {
-      "date": "2026-11-30",
-      "track": "SRE",
-      "source": "SRE Weekly",
-      "text": "SRE Weekly Issue #545",
-      "link": "https://sreweekly.com/sre-weekly-issue-545/"
+      "source": "Simon Willison",
+      "text": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
     },
     {
       "date": "2026-12-21",
-      "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Building a Real-Time Ads Entity Graph",
-      "link": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"
+      "track": "Cloud",
+      "source": "Cloudflare",
+      "text": "Introducing global rate limiting",
+      "link": "https://blog.cloudflare.com/global-rate-limiting/"
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-18",
+      "track": "SRE",
+      "source": "Grafana",
+      "text": "2027 observability trends and predictions from Grafana Labs: more data to observe, more AI in the loop",
+      "link": "https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/"
+    },
+    {
+      "date": "2026-12-11",
+      "track": "Systems",
+      "source": "Netflix Tech",
+      "text": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+      "link": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"
+    },
+    {
+      "date": "2026-12-24",
       "track": "News",
-      "source": "The Verge",
-      "text": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      "source": "Ars Technica",
+      "text": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
     }
   ]
 }
