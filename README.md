@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=9fe1b0fe" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=f839006d" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/openai-safety-cases-update"><img src="generated/feed-item-0.svg?v=ee852aa7" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"><img src="generated/feed-item-1.svg?v=9eabb506" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"><img src="generated/feed-item-2.svg?v=cd97278d" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/fragments/2026-11-20.html"><img src="generated/feed-item-3.svg?v=9699c707" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"><img src="generated/feed-item-4.svg?v=dae587e9" alt="News — The Verge" width="720" align="top" /></a><!--
+--><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"><img src="generated/feed-item-0.svg?v=9feac355" alt="AI — Google AI" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"><img src="generated/feed-item-1.svg?v=d51d25f4" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://sreweekly.com/sre-weekly-issue-545/"><img src="generated/feed-item-2.svg?v=26eddca6" alt="SRE — SRE Weekly" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=f1fe3b9b" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"><img src="generated/feed-item-4.svg?v=8e3e8144" alt="News — The Verge" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
