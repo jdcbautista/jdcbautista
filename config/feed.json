@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-27",
+      "date": "2026-12-22",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "Endings and Beginnings",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+      "source": "OpenAI",
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-17",
       "track": "Cloud",
       "source": "AWS DevOps",
-      "text": "Guardrails for AI agents: AWS managed proactive controls in CloudFormation and CDK",
-      "link": "https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/"
+      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-16",
       "track": "SRE",
       "source": "Rootly",
-      "text": "Best incident management software (2027)",
-      "link": "https://rootly.com/blog/best-incident-management-software-2027"
+      "text": "Designing for ten incidents and for a hundred thousand",
+      "link": "https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-28",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: December 15",
-      "link": "https://martinfowler.com/fragments/2026-12-15.html"
+      "source": "InfoQ",
+      "text": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+      "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-25",
+      "date": "2026-12-28",
       "track": "News",
       "source": "Ars Technica",
-      "text": "My smoke alarm expired like a carton of milk—your holiday gadgets don't have to",
-      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
+      "text": "Big scientific publisher down for five days due to cybersecurity incident",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
     }
   ]
 }
