@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=f839006d" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=69bd5a61" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://simonwillison.net/2026/Dec/27/hn-51072289/"><img src="generated/feed-item-0.svg?v=53c9998c" alt="AI — Simon Willison" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/global-rate-limiting/"><img src="generated/feed-item-1.svg?v=51c344e9" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://grafana.com/blog/2027-observability-trends-and-predictions-from-grafana-labs/"><img src="generated/feed-item-2.svg?v=130ddb13" alt="SRE — Grafana" width="720" align="top" /></a><!--
---><a href="https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=84b06ad1" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
---><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"><img src="generated/feed-item-4.svg?v=6e4d8de4" alt="News — Ars Technica" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"><img src="generated/feed-item-0.svg?v=55295278" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/guardrails-for-ai-agents-aws-managed-proactive-controls-in-cloudformation-and-cdk/"><img src="generated/feed-item-1.svg?v=eabe0ba5" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/best-incident-management-software-2027"><img src="generated/feed-item-2.svg?v=6c670b0b" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://martinfowler.com/fragments/2026-12-15.html"><img src="generated/feed-item-3.svg?v=0dc7c155" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"><img src="generated/feed-item-4.svg?v=7839b26e" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
