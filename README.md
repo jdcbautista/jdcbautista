@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=69bd5a61" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=6a5d3ea5" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/chatgpt-financial-services-updates"><img src="generated/feed-item-0.svg?v=605cad72" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"><img src="generated/feed-item-1.svg?v=9eabb506" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"><img src="generated/feed-item-2.svg?v=cd97278d" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=3a2e323f" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"><img src="generated/feed-item-4.svg?v=6a804374" alt="News — Ars Technica" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/surprising-agent-behavior-in-eim1"><img src="generated/feed-item-0.svg?v=41dc4ae7" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/"><img src="generated/feed-item-1.svg?v=5d55bdda" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/your-first-sev1-shouldnt-be-your-first-time-in-command"><img src="generated/feed-item-2.svg?v=17a8b267" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"><img src="generated/feed-item-3.svg?v=044f5171" alt="Systems — Stack Overflow" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"><img src="generated/feed-item-4.svg?v=53a770bd" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
