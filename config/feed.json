@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "track": "AI",
       "source": "OpenAI",
-      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates"
+      "text": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-11-20",
       "track": "Cloud",
       "source": "AWS DevOps",
-      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
-      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
+      "text": "Announcing custom execution roles for AWS CloudFormation StackSets",
+      "link": "https://aws.amazon.com/blogs/devops/announcing-custom-execution-roles-for-aws-cloudformation-stacksets/"
     },
     {
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "track": "SRE",
       "source": "Rootly",
-      "text": "Designing for ten incidents and for a hundred thousand",
-      "link": "https://rootly.com/blog/designing-for-ten-incidents-and-for-a-hundred-thousand"
+      "text": "Your first SEV1 shouldn't be your first time in command",
+      "link": "https://rootly.com/blog/your-first-sev1-shouldnt-be-your-first-time-in-command"
     },
     {
       "date": "2026-12-28",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
-      "link": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "Stack Overflow",
+      "text": "Is that allowed? Authentication and authorization in Model Context Protocol",
+      "link": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-27",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Big scientific publisher down for five days due to cybersecurity incident",
-      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+      "source": "TechCrunch AI",
+      "text": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
     }
   ]
 }
