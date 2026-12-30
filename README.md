@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=6a5d3ea5" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=7050c51f" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"><img src="generated/feed-item-0.svg?v=df19784b" alt="AI — Import AI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/autonomous-waf/"><img src="generated/feed-item-1.svg?v=5d1ba5ae" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/gremlin-wrapped-2026-the-year-in-outages-and-reliability"><img src="generated/feed-item-2.svg?v=a05e5e6b" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=6aee59b0" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
---><a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"><img src="generated/feed-item-4.svg?v=19696a9c" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
+--><a href="https://openai.com/index/chatgpt-financial-services-updates"><img src="generated/feed-item-0.svg?v=605cad72" alt="AI — OpenAI" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"><img src="generated/feed-item-1.svg?v=bb578269" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"><img src="generated/feed-item-2.svg?v=ba244f99" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1116900/"><img src="generated/feed-item-3.svg?v=fb7e0224" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.assemblee-nationale.fr/"><img src="generated/feed-item-4.svg?v=ce2326fb" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
