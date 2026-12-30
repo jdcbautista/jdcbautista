@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://openai.com/index/chatgpt-financial-services-updates"><img src="generated/feed-item-0.svg?v=605cad72" alt="AI — OpenAI" width="720" align="top" /></a><!--
---><a href="https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"><img src="generated/feed-item-1.svg?v=bb578269" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"><img src="generated/feed-item-2.svg?v=ba244f99" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://lwn.net/Articles/1116900/"><img src="generated/feed-item-3.svg?v=fb7e0224" alt="Systems — LWN" width="720" align="top" /></a><!--
---><a href="https://www.assemblee-nationale.fr/"><img src="generated/feed-item-4.svg?v=ce2326fb" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"><img src="generated/feed-item-0.svg?v=6ebaca61" alt="AI — Simon Willison" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"><img src="generated/feed-item-1.svg?v=9eabb506" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/"><img src="generated/feed-item-2.svg?v=29297914" alt="SRE — Grafana" width="720" align="top" /></a><!--
+--><a href="https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"><img src="generated/feed-item-3.svg?v=5d6d7bd6" alt="Systems — Netflix Tech" width="720" align="top" /></a><!--
+--><a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"><img src="generated/feed-item-4.svg?v=672ef0e0" alt="News — Ars Technica" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
