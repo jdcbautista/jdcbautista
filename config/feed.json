@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates"
+      "source": "Simon Willison",
+      "text": "Datasette video advent calendar retrospective",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-17",
       "track": "Cloud",
       "source": "AWS DevOps",
-      "text": "Viral month data transfer costs on the new AWS Amplify and other hosts",
-      "link": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"
+      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-16",
       "track": "SRE",
-      "source": "Gremlin",
-      "text": "Keeping Kubernetes workloads ready for traffic spikes with Horizontal Pod Autoscalers",
-      "link": "https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"
+      "source": "Grafana",
+      "text": "Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work",
+      "link": "https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-15",
       "track": "Systems",
-      "source": "LWN",
-      "text": "Security updates for Tuesday",
-      "link": "https://lwn.net/Articles/1116900/"
+      "source": "Netflix Tech",
+      "text": "How Netflix Sees Inside GenAI Requests",
+      "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
     },
     {
       "date": "2026-12-30",
       "track": "News",
-      "source": "Hacker News",
-      "text": "France's National Assembly website defaced",
-      "link": "https://www.assemblee-nationale.fr/"
+      "source": "Ars Technica",
+      "text": "Customers paid the price for smart gadget companies' growing pains in 2026",
+      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
     }
   ]
 }
