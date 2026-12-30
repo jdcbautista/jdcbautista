@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-23",
-      "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
-    },
-    {
       "date": "2026-12-22",
-      "track": "Cloud",
-      "source": "Cloudflare",
-      "text": "Introducing Autonomous WAF: The attack is in the pattern",
-      "link": "https://blog.cloudflare.com/autonomous-waf/"
+      "track": "AI",
+      "source": "OpenAI",
+      "text": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates"
     },
     {
       "date": "2026-12-08",
-      "track": "SRE",
-      "source": "Gremlin",
-      "text": "Gremlin Wrapped 2026: The year in outages and reliability",
-      "link": "https://www.gremlin.com/blog/gremlin-wrapped-2026-the-year-in-outages-and-reliability"
+      "track": "Cloud",
+      "source": "AWS DevOps",
+      "text": "Viral month data transfer costs on the new AWS Amplify and other hosts",
+      "link": "https://aws.amazon.com/blogs/devops/viral-month-data-transfer-costs-on-the-new-aws-amplify-and-other-hosts/"
     },
     {
-      "date": "2026-12-15",
-      "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "Isolating, observing and controlling AI agents",
-      "link": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4"
+      "date": "2026-12-14",
+      "track": "SRE",
+      "source": "Gremlin",
+      "text": "Keeping Kubernetes workloads ready for traffic spikes with Horizontal Pod Autoscalers",
+      "link": "https://www.gremlin.com/blog/kubernetes-horizontal-pod-autoscaler-detected-risk"
     },
     {
       "date": "2026-12-29",
+      "track": "Systems",
+      "source": "LWN",
+      "text": "Security updates for Tuesday",
+      "link": "https://lwn.net/Articles/1116900/"
+    },
+    {
+      "date": "2026-12-30",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      "source": "Hacker News",
+      "text": "France's National Assembly website defaced",
+      "link": "https://www.assemblee-nationale.fr/"
     }
   ]
 }
