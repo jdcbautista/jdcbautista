@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-28",
-      "track": "AI",
-      "source": "Google AI",
-      "text": "6 ways to stick to your 2027 resolutions with Search",
-      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
-    },
-    {
-      "date": "2026-12-23",
-      "track": "Cloud",
-      "source": "Cloudflare",
-      "text": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
-      "link": "https://blog.cloudflare.com/tepd-disaggregation/"
-    },
-    {
       "date": "2026-12-17",
+      "track": "AI",
+      "source": "Hugging Face",
+      "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
+    },
+    {
+      "date": "2026-12-03",
+      "track": "Cloud",
+      "source": "HashiCorp",
+      "text": "From cryptographic risk to crypto-agility in five stages",
+      "link": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"
+    },
+    {
+      "date": "2026-12-11",
       "track": "SRE",
-      "source": "Gremlin",
-      "text": "How to prevent retry storms on Google Cloud with backend service circuit breakers",
-      "link": "https://www.gremlin.com/blog/stop-retry-storms-gcp-circuit-breakers"
+      "source": "Rootly",
+      "text": "Best incident management software (2027)",
+      "link": "https://rootly.com/blog/best-incident-management-software-2027"
     },
     {
       "date": "2026-12-31",
       "track": "Systems",
       "source": "InfoQ",
-      "text": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
-      "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "text": "How Artificial Intelligence Changes the Work of Software Engineers",
+      "link": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "track": "News",
-      "source": "MIT Tech Review",
-      "text": "How will we know when we've found life beyond Earth?",
-      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
+      "source": "Hacker News",
+      "text": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "link": "https://orlp.net/blog/anchorsort/"
     }
   ]
 }

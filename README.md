@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"><img src="generated/feed-item-0.svg?v=95cffbc8" alt="AI — Google AI" width="720" align="top" /></a><!--
---><a href="https://blog.cloudflare.com/tepd-disaggregation/"><img src="generated/feed-item-1.svg?v=877e6f16" alt="Cloud — Cloudflare" width="720" align="top" /></a><!--
---><a href="https://www.gremlin.com/blog/stop-retry-storms-gcp-circuit-breakers"><img src="generated/feed-item-2.svg?v=ec43290a" alt="SRE — Gremlin" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=805406bf" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"><img src="generated/feed-item-4.svg?v=4b9e5a62" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="generated/feed-item-0.svg?v=74c84f06" alt="AI — Hugging Face" width="720" align="top" /></a><!--
+--><a href="https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"><img src="generated/feed-item-1.svg?v=136c64b2" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/best-incident-management-software-2027"><img src="generated/feed-item-2.svg?v=6c670b0b" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=3a3901d7" alt="Systems — InfoQ" width="720" align="top" /></a><!--
+--><a href="https://orlp.net/blog/anchorsort/"><img src="generated/feed-item-4.svg?v=0a68340b" alt="News — Hacker News" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
