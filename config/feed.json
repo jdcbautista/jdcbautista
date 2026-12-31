@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-28",
       "track": "AI",
-      "source": "Simon Willison",
-      "text": "Datasette video advent calendar retrospective",
-      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+      "source": "Google AI",
+      "text": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "date": "2026-12-23",
+      "track": "Cloud",
+      "source": "Cloudflare",
+      "text": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "link": "https://blog.cloudflare.com/tepd-disaggregation/"
     },
     {
       "date": "2026-12-17",
-      "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
-      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
-    },
-    {
-      "date": "2026-12-16",
       "track": "SRE",
-      "source": "Grafana",
-      "text": "Grafana Assistant's new built-in skills: reduce the context switching to better fit how you work",
-      "link": "https://grafana.com/blog/grafana-assistant-s-new-built-in-skills-reduce-the-context-switching-to-better-fit-how-you-work/"
+      "source": "Gremlin",
+      "text": "How to prevent retry storms on Google Cloud with backend service circuit breakers",
+      "link": "https://www.gremlin.com/blog/stop-retry-storms-gcp-circuit-breakers"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-31",
       "track": "Systems",
-      "source": "Netflix Tech",
-      "text": "How Netflix Sees Inside GenAI Requests",
-      "link": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4"
+      "source": "InfoQ",
+      "text": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+      "link": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-29",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Customers paid the price for smart gadget companies' growing pains in 2026",
-      "link": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/"
+      "source": "MIT Tech Review",
+      "text": "How will we know when we've found life beyond Earth?",
+      "link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/"
     }
   ]
 }
