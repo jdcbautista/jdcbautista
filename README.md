@@ -26,7 +26,7 @@
 <br>
 
 <p align="center">
-  <img src="generated/quote.svg?v=e0fa4229" alt="Quote of the day" width="82%" />
+  <img src="generated/quote.svg?v=99d87fa4" alt="Quote of the day" width="82%" />
 </p>
 
 <br>
@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://huggingface.co/blog/allenai/molmo3-vllm"><img src="generated/feed-item-0.svg?v=74c84f06" alt="AI — Hugging Face" width="720" align="top" /></a><!--
---><a href="https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"><img src="generated/feed-item-1.svg?v=136c64b2" alt="Cloud — HashiCorp" width="720" align="top" /></a><!--
---><a href="https://rootly.com/blog/best-incident-management-software-2027"><img src="generated/feed-item-2.svg?v=6c670b0b" alt="SRE — Rootly" width="720" align="top" /></a><!--
---><a href="https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"><img src="generated/feed-item-3.svg?v=3a3901d7" alt="Systems — InfoQ" width="720" align="top" /></a><!--
---><a href="https://orlp.net/blog/anchorsort/"><img src="generated/feed-item-4.svg?v=0a68340b" alt="News — Hacker News" width="720" align="top" /></a><!--
+--><a href="https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"><img src="generated/feed-item-0.svg?v=df19784b" alt="AI — Import AI" width="720" align="top" /></a><!--
+--><a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"><img src="generated/feed-item-1.svg?v=9eabb506" alt="Cloud — AWS DevOps" width="720" align="top" /></a><!--
+--><a href="https://rootly.com/blog/its-azures-outage-but-its-still-your-incident"><img src="generated/feed-item-2.svg?v=5caa9e24" alt="SRE — Rootly" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1117143/"><img src="generated/feed-item-3.svg?v=ba3a1f09" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"><img src="generated/feed-item-4.svg?v=876b1b32" alt="News — TechCrunch AI" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
