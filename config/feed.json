@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-17",
+      "date": "2026-11-23",
       "track": "AI",
-      "source": "Hugging Face",
-      "text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "link": "https://huggingface.co/blog/allenai/molmo3-vllm"
+      "source": "Import AI",
+      "text": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
     },
     {
-      "date": "2026-12-03",
+      "date": "2026-12-17",
       "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "From cryptographic risk to crypto-agility in five stages",
-      "link": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"
+      "source": "AWS DevOps",
+      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-14",
       "track": "SRE",
       "source": "Rootly",
-      "text": "Best incident management software (2027)",
-      "link": "https://rootly.com/blog/best-incident-management-software-2027"
+      "text": "It's Azure's outage, but it's still your incident",
+      "link": "https://rootly.com/blog/its-azures-outage-but-its-still-your-incident"
     },
     {
       "date": "2026-12-31",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "How Artificial Intelligence Changes the Work of Software Engineers",
-      "link": "https://www.infoq.com/news/2026/12/AI-work-software-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "LWN",
+      "text": "Security updates for Thursday",
+      "link": "https://lwn.net/Articles/1117143/"
     },
     {
-      "date": "2026-12-31",
+      "date": "2026-12-30",
       "track": "News",
-      "source": "Hacker News",
-      "text": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "link": "https://orlp.net/blog/anchorsort/"
+      "source": "TechCrunch AI",
+      "text": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     }
   ]
 }
