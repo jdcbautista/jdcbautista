@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-11-23",
+      "date": "2026-12-23",
       "track": "AI",
-      "source": "Import AI",
-      "text": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "link": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
+      "source": "OpenAI",
+      "text": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds"
     },
     {
-      "date": "2026-12-17",
+      "date": "2026-12-04",
       "track": "Cloud",
-      "source": "AWS DevOps",
-      "text": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
-      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
+      "source": "HashiCorp",
+      "text": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+      "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-30",
       "track": "SRE",
-      "source": "Rootly",
-      "text": "It's Azure's outage, but it's still your incident",
-      "link": "https://rootly.com/blog/its-azures-outage-but-its-still-your-incident"
+      "source": "Datadog",
+      "text": "Investigate unusual Bedrock activity after a LiteLLM compromise",
+      "link": "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/"
     },
     {
       "date": "2026-12-31",
       "track": "Systems",
-      "source": "LWN",
-      "text": "Security updates for Thursday",
-      "link": "https://lwn.net/Articles/1117143/"
+      "source": "InfoQ",
+      "text": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     },
     {
-      "date": "2026-12-30",
+      "date": "2027-01-01",
       "track": "News",
-      "source": "TechCrunch AI",
-      "text": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      "source": "Ars Technica",
+      "text": "Disney rings in the new year with full trailer for Ahsoka S2",
+      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
     }
   ]
 }
