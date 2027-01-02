@@ -3,39 +3,39 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-23",
+      "date": "2026-12-07",
       "track": "AI",
-      "source": "OpenAI",
-      "text": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds"
-    },
-    {
-      "date": "2026-12-04",
-      "track": "Cloud",
-      "source": "HashiCorp",
-      "text": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
-      "link": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
-    },
-    {
-      "date": "2026-12-30",
-      "track": "SRE",
-      "source": "Datadog",
-      "text": "Investigate unusual Bedrock activity after a LiteLLM compromise",
-      "link": "https://www.datadoghq.com/blog/investigate-unusual-bedrock-activity/"
+      "source": "Import AI",
+      "text": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
     },
     {
       "date": "2026-12-31",
+      "track": "Cloud",
+      "source": "Kubernetes",
+      "text": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"
+    },
+    {
+      "date": "2026-12-23",
+      "track": "SRE",
+      "source": "Datadog",
+      "text": "Enable serverless tracing with Single Step Instrumentation",
+      "link": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/"
+    },
+    {
+      "date": "2026-12-21",
       "track": "Systems",
-      "source": "InfoQ",
-      "text": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-      "link": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+      "source": "Martin Fowler",
+      "text": "Fragments: December 21",
+      "link": "https://martinfowler.com/fragments/2026-12-21.html"
     },
     {
       "date": "2027-01-01",
       "track": "News",
-      "source": "Ars Technica",
-      "text": "Disney rings in the new year with full trailer for Ahsoka S2",
-      "link": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/"
+      "source": "MIT Tech Review",
+      "text": "Until breathing feels good",
+      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
     }
   ]
 }
