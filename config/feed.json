@@ -3,11 +3,11 @@
   "note": "One random recent article per track, from config/feeds.csv. Regenerated each run.",
   "items": [
     {
-      "date": "2026-12-07",
+      "date": "2026-11-16",
       "track": "AI",
       "source": "Import AI",
-      "text": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "link": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
+      "text": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+      "link": "https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/"
     },
     {
       "date": "2026-12-31",
@@ -17,25 +17,25 @@
       "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-08",
       "track": "SRE",
-      "source": "Datadog",
-      "text": "Enable serverless tracing with Single Step Instrumentation",
-      "link": "https://www.datadoghq.com/blog/serverless-single-step-instrumentation/"
+      "source": "Gremlin",
+      "text": "Gremlin Wrapped 2026: The year in outages and reliability",
+      "link": "https://www.gremlin.com/blog/gremlin-wrapped-2026-the-year-in-outages-and-reliability"
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-31",
       "track": "Systems",
-      "source": "Martin Fowler",
-      "text": "Fragments: December 21",
-      "link": "https://martinfowler.com/fragments/2026-12-21.html"
+      "source": "LWN",
+      "text": "Niri 26.12 released",
+      "link": "https://lwn.net/Articles/1117144/"
     },
     {
-      "date": "2027-01-01",
+      "date": "2026-12-31",
       "track": "News",
       "source": "MIT Tech Review",
-      "text": "Until breathing feels good",
-      "link": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"
+      "text": "How Copenhagen charts a path forward for clean shipping",
+      "link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"
     }
   ]
 }

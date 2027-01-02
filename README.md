@@ -38,11 +38,11 @@
 <br>
 
 <div align="center"><img src="generated/feed-header.svg?v=74197df9" alt="Feed" width="720" align="top" /><!--
---><a href="https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"><img src="generated/feed-item-0.svg?v=78165c83" alt="AI — Import AI" width="720" align="top" /></a><!--
+--><a href="https://jack-clark.net/2026/11/16/import-ai-481-ai-sub-contractors-a-wet-lab-for-ai-and-subterfuge-during-development/"><img src="generated/feed-item-0.svg?v=a117e5ac" alt="AI — Import AI" width="720" align="top" /></a><!--
 --><a href="https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/"><img src="generated/feed-item-1.svg?v=5c56fdb5" alt="Cloud — Kubernetes" width="720" align="top" /></a><!--
---><a href="https://www.datadoghq.com/blog/serverless-single-step-instrumentation/"><img src="generated/feed-item-2.svg?v=95c66991" alt="SRE — Datadog" width="720" align="top" /></a><!--
---><a href="https://martinfowler.com/fragments/2026-12-21.html"><img src="generated/feed-item-3.svg?v=547518ae" alt="Systems — Martin Fowler" width="720" align="top" /></a><!--
---><a href="https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/"><img src="generated/feed-item-4.svg?v=89049f08" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
+--><a href="https://www.gremlin.com/blog/gremlin-wrapped-2026-the-year-in-outages-and-reliability"><img src="generated/feed-item-2.svg?v=a05e5e6b" alt="SRE — Gremlin" width="720" align="top" /></a><!--
+--><a href="https://lwn.net/Articles/1117144/"><img src="generated/feed-item-3.svg?v=4fc8ecc6" alt="Systems — LWN" width="720" align="top" /></a><!--
+--><a href="https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/"><img src="generated/feed-item-4.svg?v=3a3cecdc" alt="News — MIT Tech Review" width="720" align="top" /></a><!--
 --><img src="generated/feed-footer.svg?v=4aa5f6f2" alt="Feed" width="720" align="top" /></div>
 
 <p align="center"><sub>◷ Quote rotates daily · feed refreshes twice daily · auto-updated by GitHub Actions</sub></p>
